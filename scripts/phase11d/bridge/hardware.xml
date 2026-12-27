@@ -1,0 +1,6 @@
+<library path="phase11d_effort">
+  <class name="phase11d/LiberoEffort" type="phase11d::LiberoEffort"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>Seven LIBERO joint positions and velocities in, seven exclusive efforts out.</description>
+  </class>
+</library>

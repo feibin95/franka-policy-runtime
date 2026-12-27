@@ -1,0 +1,64 @@
+diff -ru src/crisp_controllers/include/crisp_controllers/utils/friction_model.hpp patched-src/crisp_controllers/include/crisp_controllers/utils/friction_model.hpp
+--- src/crisp_controllers/include/crisp_controllers/utils/friction_model.hpp	2026-12-26 09:40:40
++++ patched-src/crisp_controllers/include/crisp_controllers/utils/friction_model.hpp	2026-12-26 09:42:16
+@@ -2,8 +2,6 @@
+ // Based in
+ // https://github.com/marcocognetti/FrankaEmikaPandaDynModel/tree/master
+ 
+-#include <Eigen/src/Core/GlobalFunctions.h>
+-#include <Eigen/src/Core/Matrix.h>
+ #include <Eigen/Core>
+ 
+ inline Eigen::VectorXd get_friction(
+diff -ru src/crisp_controllers/src/cartesian_admittance_controller.cpp patched-src/crisp_controllers/src/cartesian_admittance_controller.cpp
+--- src/crisp_controllers/src/cartesian_admittance_controller.cpp	2026-12-26 09:40:47
++++ patched-src/crisp_controllers/src/cartesian_admittance_controller.cpp	2026-12-26 09:41:28
+@@ -3,7 +3,7 @@
+ #include <cmath>
+ #include <cstddef>
+ 
+-#include <Eigen/src/Core/Matrix.h>  // NOLINT(build/include_order)
++#include <Eigen/Core>  // NOLINT(build/include_order)
+ #include <fmt/format.h>
+ #include <controller_interface/controller_interface_base.hpp>
+ #include <rclcpp/logging.hpp>
+diff -ru src/crisp_controllers/src/cartesian_controller.cpp patched-src/crisp_controllers/src/cartesian_controller.cpp
+--- src/crisp_controllers/src/cartesian_controller.cpp	2026-12-26 09:40:40
++++ patched-src/crisp_controllers/src/cartesian_controller.cpp	2026-12-26 09:41:28
+@@ -3,7 +3,7 @@
+ #include <cmath>
+ #include <cstddef>
+ 
+-#include <Eigen/src/Core/Matrix.h>  // NOLINT(build/include_order)
++#include <Eigen/Core>  // NOLINT(build/include_order)
+ #include <fmt/format.h>
+ #include <controller_interface/controller_interface_base.hpp>
+ #include <rclcpp/logging.hpp>
+diff -ru src/crisp_controllers/src/pose_broadcaster.cpp patched-src/crisp_controllers/src/pose_broadcaster.cpp
+--- src/crisp_controllers/src/pose_broadcaster.cpp	2026-12-26 09:40:40
++++ patched-src/crisp_controllers/src/pose_broadcaster.cpp	2026-12-26 09:41:28
+@@ -1,9 +1,8 @@
+-#include <binders.h>
+ #include <cassert>
+ #include <cmath>
+ #include <memory>
+ 
+-#include <Eigen/src/Core/Matrix.h>  // NOLINT(build/include_order)
++#include <Eigen/Core>  // NOLINT(build/include_order)
+ #include <crisp_controllers/pose_broadcaster.hpp>
+ #include "crisp_controllers/utils/ros2_version.hpp"
+ 
+diff -ru src/crisp_controllers/src/twist_broadcaster.cpp patched-src/crisp_controllers/src/twist_broadcaster.cpp
+--- src/crisp_controllers/src/twist_broadcaster.cpp	2026-12-26 09:40:47
++++ patched-src/crisp_controllers/src/twist_broadcaster.cpp	2026-12-26 09:41:28
+@@ -1,9 +1,8 @@
+-#include <binders.h>
+ #include <cassert>
+ #include <cmath>
+ #include <memory>
+ 
+-#include <Eigen/src/Core/Matrix.h>  // NOLINT(build/include_order)
++#include <Eigen/Core>  // NOLINT(build/include_order)
+ #include <crisp_controllers/twist_broadcaster.hpp>
+ #include "crisp_controllers/utils/ros2_version.hpp"
+ 

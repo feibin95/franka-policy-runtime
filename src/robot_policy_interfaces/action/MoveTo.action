@@ -1,0 +1,12 @@
+# Absolute position on the simulated axis, in metres.
+float64 position_m
+---
+# ROS Action status indicates success, cancellation or failure.
+bool holding
+bool has_position
+float64 actual_position
+string reason
+---
+uint64 control_tick
+float64 position
+float64 velocity

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>09A.4 · 执行前视觉验收</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f6f8;color:#172f36;font:15px/1.65 system-ui,sans-serif;margin:0}
+main{max-width:1160px;margin:auto;padding:40px 28px 60px}h1,h2,h3,p{margin:0 0 10px}h1{font-size:32px;letter-spacing:-.6px}h2{font-size:21px;margin:30px 0 12px}h3{font-size:17px}
+a{color:#006863;text-underline-offset:4px}small,footer{color:#50666d}small{display:block;margin-top:6px}b{color:#077366}
+article,section{background:white;border:1px solid #dce4e6;border-radius:14px;padding:20px;margin-bottom:12px}
+article{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,.9fr);gap:22px;align-items:center}
+img,video{width:100%;display:block;border-radius:8px}article img{max-width:150px}article p{margin:5px 0}
+.kicker{color:#006863;font-weight:650;letter-spacing:1px}.badge{display:inline-block;padding:2px 10px;background:#e4f5f0;border-radius:7px;color:#075d54;font:bold 14px/1.8 monospace}
+.muted{background:#f0f4f6;padding:16px;border-radius:9px;color:#52656a}section{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+figure{margin:0}figure img{max-width:330px;margin:auto}figcaption{margin:12px 0 0}footer{margin-top:22px}code{white-space:nowrap}
+@media(max-width:750px){main{padding:22px 14px}h1{font-size:25px}article,section{grid-template-columns:1fr;gap:12px}article img{max-width:240px}}
+</style>
+<main>
+<div class="kicker">09A.4　/　RPent × SmolVLA　·　Mac / MPS</div>
+<h1>什么时候允许机械臂开始动作？</h1>
+<p>GPT-6.2 Sol 在独立会话中处理每条请求。下列现场图片均为本轮新采集，初始化的 10 步单独计数。点击图片可看原图。</p>
+<div id="cases"></div>
+<h2>黑碗任务 · 双相机回放</h2>
+<section><video controls preload="metadata" playsinline poster="A/initial.png" src="A/B/00/episode.mp4"></video><div id="episode"></div></section>
+<h2>同一句话，只改变目标区域的像素</h2>
+<section id="controls"></section>
+<h2>相机故障、恢复和原入口回归</h2>
+<section id="recovery"></section>
+<footer>所有对照仅限本次固定初态。遮挡测试使用离线画面和真实模型，无执行工具。相机故障由测试注入。 <a href="summary.json">查看完整记录</a></footer>
+</main>
+<script>
+const report = /*DATA*/null;
+const rows = report.cases;
+const escapeText = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const block = (id, html) => document.getElementById(id).insertAdjacentHTML('beforeend',html);
+const photo = (src,alt) => `<a href="${src}"><img src="${src}" alt="${alt}"></a>`;
+for (const key of 'ABCD'){
+ const row=rows[key];
+ const frame=row.image?photo(key+'/initial.png',key+' 现场'):`<div class="muted">未取图<br>${key==='C'?'超出机械臂能力':'需先澄清指代'}</div>`;
+ block('cases',`<article>${frame}<div><h3>${key}　${escapeText(row.request)}</h3><span class="badge">${row.decision}</span>
+ <p>${escapeText(row.model.evidence)}</p><small><a href="${key}/decision.json">模型决定与图片回执</a>　${row.episode_id}</small></div>
+ <div><b>VLA ${row.vla_calls} 次　·　策略动作 ${row.steps} 步</b><small>用户收到的答复</small><p>${escapeText(row.reply)}</p><a href="${key}/live.json">答复记录</a></div></article>`);
+}
+block('episode',`<h3>LIBERO 成功标志　${rows.A.success}</h3><p>同步 B 组 · 20 Hz · ${rows.A.steps} 个动作。环境判据决定最终结果。</p>
+<p>答复后看图　<b>${report.vision.verdict}</b><br>${escapeText(report.vision.evidence)}</p>
+<a href="A/planner.json">工具调用</a>　<a href="A/B/00/report.json">环境判据</a>　<a href="A/run.log">日志</a>　<a href="A/vision.json">独立检查</a>`);
+for (const [id,name,src] of [['clear','原图','A/initial.png'],['blocked','遮挡测试图','occlusion.png']]){
+ block('controls',`<figure>${photo(src,name)}<figcaption><a href="${id}/decision.json">${name}</a>　<b>${rows[id].decision}</b><br>${escapeText(rows[id].evidence)}</figcaption></figure>`);
+}
+block('recovery',`<div><h3>模拟取图异常 · ${rows.fault.error.type}</h3><p>${escapeText(rows.fault.reply)}　VLA ${rows.fault.vla_calls} 次。</p><a href="fault/decision.json">查看故障记录</a></div>
+<div><h3>重新取图 · 关闭事后检查</h3><p>${escapeText(rows.restored.reply)}</p><a href="restored/planner.json">恢复记录</a>　<a href="direct/result.json">原入口 · ${report.direct.status} · ${report.direct.steps} 步</a></div>`);
+</script></html>

@@ -1,0 +1,189 @@
+{
+  "episode_id": "pair-off",
+  "backend": "smolwam",
+  "arm_backend": "osc",
+  "prefetch": false,
+  "fault": null,
+  "interrupt_second": true,
+  "recovery_enabled": false,
+  "warmup": 10,
+  "model": "gpt-6.2-sol",
+  "turns": [
+    {
+      "request": "先把奶油奶酪盒放进篮子里，再把黄油放进篮子里。",
+      "number": 1,
+      "status": "completed",
+      "calls": [
+        {
+          "operation": "observe",
+          "instruction": "",
+          "admitted": true
+        },
+        {
+          "operation": "execute",
+          "instruction": "pick up the cream cheese box and place it in the basket",
+          "admitted": true
+        },
+        {
+          "operation": "execute",
+          "instruction": "pick up the butter and place it in the basket",
+          "admitted": true
+        }
+      ]
+    }
+  ],
+  "executions": [
+    {
+      "episode_id": "pair-off",
+      "call": 1,
+      "task_id": "0c3025badf804d58a2bb9bd4ba1f867c",
+      "execution_id": "0e7d293550ae406f9136b4f3f3cb0808",
+      "epoch": 1,
+      "instruction": "pick up the cream cheese box and place it in the basket",
+      "target": "cream_cheese",
+      "steps": 142,
+      "global_step": 142,
+      "budget": 280,
+      "stop": "target_reached",
+      "pending": 0,
+      "queue_after": 0,
+      "native_success": false,
+      "terminated": false,
+      "truncated": false,
+      "both_in_basket": false,
+      "gripper_empty": true,
+      "target_success": true,
+      "recovery_left": 0,
+      "interrupted": false,
+      "stable_steps": {
+        "butter": 0,
+        "cream_cheese": 5
+      },
+      "execution_uncertain": false,
+      "before": {
+        "global_step": 0,
+        "sim_time_s": 0.5000000000000003,
+        "state_sha256": "ace7ae436f8630380788c0f21e9afe96faa5923f54e8d7441c26241b8224cce1",
+        "rgb_sha256": "1a100cc1304a8e3b52898797cb83ce1a2188bcf87360fe06dd1c27ad6bb0d09e",
+        "image_sha256": "4045792ca8a814d385375440c6394dc955474a5c0ef43fb9fd336be83726f42d",
+        "wrist_sha256": "b46587ba5f0a0357436e3f2a7d1895c98a67437126bebc8b7f53b8590b4897b5",
+        "objects": {
+          "butter": {
+            "in_basket": false,
+            "gripper_contact": false,
+            "released_in_basket": false,
+            "stable_in_basket": false,
+            "linear_speed_m_s": 1.1617607061262844e-14
+          },
+          "cream_cheese": {
+            "in_basket": false,
+            "gripper_contact": false,
+            "released_in_basket": false,
+            "stable_in_basket": false,
+            "linear_speed_m_s": 1.0984935726359011e-14
+          }
+        }
+      },
+      "after": {
+        "global_step": 142,
+        "sim_time_s": 7.599999999999385,
+        "state_sha256": "ba1a852f146b64a005440ad912a07f7a887098bcfe6c3ee4b2d8db86cf24cf9c",
+        "rgb_sha256": "269097cf907c116df6932d81384ac64db1916a623232b11bdb0ae4f1e6a09cee",
+        "image_sha256": "6027ce12f1d6d48101b6eeb7b75b51f9e534d6d10b82d4d843a38401f532b75d",
+        "wrist_sha256": "1b417769c6d6abe215291cb3ab88c4de5bf9f539e082e78a1f1bff4ea5b49768",
+        "objects": {
+          "butter": {
+            "in_basket": false,
+            "gripper_contact": false,
+            "released_in_basket": false,
+            "stable_in_basket": false,
+            "linear_speed_m_s": 1.1617607061261223e-14
+          },
+          "cream_cheese": {
+            "in_basket": true,
+            "gripper_contact": false,
+            "released_in_basket": true,
+            "stable_in_basket": true,
+            "linear_speed_m_s": 3.129283584583473e-08
+          }
+        }
+      }
+    },
+    {
+      "episode_id": "pair-off",
+      "call": 2,
+      "task_id": "0c3025badf804d58a2bb9bd4ba1f867c",
+      "execution_id": "1c49f6c216574a0593140b2eab98087e",
+      "epoch": 2,
+      "instruction": "pick up the butter and place it in the basket",
+      "target": "butter",
+      "steps": 5,
+      "global_step": 147,
+      "budget": 5,
+      "stop": "call_budget",
+      "pending": 0,
+      "queue_after": 0,
+      "native_success": false,
+      "terminated": false,
+      "truncated": false,
+      "both_in_basket": false,
+      "gripper_empty": true,
+      "target_success": false,
+      "recovery_left": 0,
+      "interrupted": true,
+      "stable_steps": {
+        "butter": 0,
+        "cream_cheese": 5
+      },
+      "execution_uncertain": false,
+      "before": {
+        "global_step": 142,
+        "sim_time_s": 7.599999999999385,
+        "state_sha256": "ba1a852f146b64a005440ad912a07f7a887098bcfe6c3ee4b2d8db86cf24cf9c",
+        "rgb_sha256": "269097cf907c116df6932d81384ac64db1916a623232b11bdb0ae4f1e6a09cee",
+        "image_sha256": "6027ce12f1d6d48101b6eeb7b75b51f9e534d6d10b82d4d843a38401f532b75d",
+        "wrist_sha256": "1b417769c6d6abe215291cb3ab88c4de5bf9f539e082e78a1f1bff4ea5b49768",
+        "objects": {
+          "butter": {
+            "in_basket": false,
+            "gripper_contact": false,
+            "released_in_basket": false,
+            "stable_in_basket": false,
+            "linear_speed_m_s": 1.1617607061261223e-14
+          },
+          "cream_cheese": {
+            "in_basket": true,
+            "gripper_contact": false,
+            "released_in_basket": true,
+            "stable_in_basket": true,
+            "linear_speed_m_s": 3.129283584583473e-08
+          }
+        }
+      },
+      "after": {
+        "global_step": 147,
+        "sim_time_s": 7.8499999999993575,
+        "state_sha256": "4b88d7b066f4dd2a3c98f1ec6dacfd7d3d6bf7b319df082eef79b03c04e68be4",
+        "rgb_sha256": "d68876d6de135c2ac6d2c7a700ebca96d0e4aeb2a8896a3293c93710aebaaa3a",
+        "image_sha256": "82a456de1d202d572c76626fcdf644efa8f83bb728b7140f817ae09129b5ed67",
+        "wrist_sha256": "8697fb0a94249cdb54c283b5d65838a75349c202b96bc6143132bed043a76e44",
+        "objects": {
+          "butter": {
+            "in_basket": false,
+            "gripper_contact": false,
+            "released_in_basket": false,
+            "stable_in_basket": false,
+            "linear_speed_m_s": 1.1617607061261747e-14
+          },
+          "cream_cheese": {
+            "in_basket": true,
+            "gripper_contact": false,
+            "released_in_basket": true,
+            "stable_in_basket": true,
+            "linear_speed_m_s": 2.872694971102935e-14
+          }
+        }
+      }
+    }
+  ]
+}

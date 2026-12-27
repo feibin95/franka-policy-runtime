@@ -1,0 +1,50 @@
+--- check-mac.sh	2026-12-26 09:38:26
++++ check-mac-patched.sh	2026-12-26 09:45:07
+@@ -31,10 +31,14 @@
+   if [[ $# != 0 ]]; then echo "Usage: bash check-mac.sh [--doctor]"; exit 2; fi
+   echo "[1/4] Install only from the supplied osx-arm64 lock file"
+   pixi install --locked
+-  exec pixi run --locked --clean-env bash ./check-mac.sh --inside
++  exec pixi run --locked --clean-env /bin/bash -c '
++    export PATH="$CONDA_PREFIX/bin:/usr/bin:/bin:/usr/sbin:/sbin"
++    exec /bin/bash ./check-mac-patched.sh --inside
++  '
+ fi
+ export PYTHONNOUSERSITE=1
+ export CMAKE_BUILD_PARALLEL_LEVEL=2
++export MAKEFLAGS=-j2
+ : "${CONDA_PREFIX:?Run via the supplied Pixi workspace}"
+ export CMAKE_PREFIX_PATH="$CONDA_PREFIX${CMAKE_PREFIX_PATH:+:$CMAKE_PREFIX_PATH}"
+ export AMENT_PREFIX_PATH="$CONDA_PREFIX${AMENT_PREFIX_PATH:+:$AMENT_PREFIX_PATH}"
+@@ -60,20 +64,23 @@
+ echo "[2/4] Check pinned CRISP sources"
+ python fetch_crisp.py
+ echo "[3/4] Build CRISP for macOS arm64"
+-colcon build --base-paths src/crisp_controllers --packages-select crisp_controllers \
++colcon --log-base log-patched build --build-base build-patched --install-base install-patched --base-paths patched-src/crisp_controllers --packages-select crisp_controllers \
+   --executor sequential --event-handlers console_direct+ \
+   --cmake-args -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_BUILD_TYPE=Release \
++  -DCMAKE_INSTALL_RPATH="$CONDA_PREFIX/lib" -DCMAKE_SHARED_LINKER_FLAGS="-L$CONDA_PREFIX/lib" \
+   -DBUILD_TESTING=OFF -DUSE_PRECOMPILED_HEADERS=OFF -DENABLE_NATIVE_OPTIMIZATION=OFF
+-source "$ROOT/install/local_setup.bash"
+-LIB="$ROOT/install/crisp_controllers/lib/libcrisp_controllers.dylib"
++source "$ROOT/install-patched/local_setup.bash"
++LIB="$ROOT/install-patched/crisp_controllers/lib/libcrisp_controllers.dylib"
+ if [[ ! -f "$LIB" ]]; then echo "Missing $LIB" >&2; exit 3; fi
+ file "$LIB"
+ lipo "$LIB" -verify_arch arm64
+ otool -L "$LIB"
+ echo "[4/4] Build a separate pluginlib loader and instantiate the plugin"
+-cmake -S probe -B probe-build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=arm64
+-cmake --build probe-build --parallel 2
+-file probe-build/crisp_load
+-lipo probe-build/crisp_load -verify_arch arm64
+-/usr/bin/arch -arm64 "$ROOT/probe-build/crisp_load" "$LIB"
++cmake -S probe -B probe-build-patched -G Ninja -DCMAKE_BUILD_TYPE=Release \
++  -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_BUILD_RPATH="$CONDA_PREFIX/lib" \
++  -DCMAKE_EXE_LINKER_FLAGS="-L$CONDA_PREFIX/lib -lpython3.12"
++cmake --build probe-build-patched --parallel 2
++file probe-build-patched/crisp_load
++lipo probe-build-patched/crisp_load -verify_arch arm64
++/usr/bin/arch -arm64 "$ROOT/probe-build-patched/crisp_load" "$LIB"
+ echo "NATIVE_PLUGIN_LOAD_OK  (OSC mode and motion still untested)"

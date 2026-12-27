@@ -1,0 +1,34 @@
+[workspace]
+name = "robot-vla-demo"
+version = "0.1.0"
+channels = ["https://prefix.dev/robostack-jazzy", "https://prefix.dev/conda-forge"]
+platforms = [{ name = "osx-arm64-macos-14-0", platform = "osx-arm64", macos = "14.0" }]
+
+[tasks]
+run-python = { cmd = "bash -c 'source install/setup.bash && exec python -u python/run.py'", depends-on = ["build-interfaces"] }
+run-cpp = { cmd = "bash cpp/run.sh episode", depends-on = ["build-cpp"] }
+test-python = { cmd = "bash -c 'source install/setup.bash && exec python -u tests/accept_python.py'", depends-on = ["build-interfaces"] }
+test-cpp = { cmd = "bash -c 'source install/setup.bash && exec python -u tests/accept_cpp.py'", depends-on = ["build-cpp"] }
+fault-python = { cmd = "bash -c 'source install/setup.bash && exec python -u python/run.py --test-timeout'", depends-on = ["build-interfaces"] }
+
+prepare-cpp = { cmd = "bash cpp/prepare.sh" }
+build-cpp = { cmd = "bash cpp/build.sh", depends-on = ["build-cpp-guard"] }
+build-interfaces = { cmd = "colcon build --build-base build/ros --base-paths interfaces --packages-select robot_vla_interfaces", inputs = ["interfaces/**/*"], outputs = ["install/setup.bash", "install/robot_vla_interfaces/**/*"] }
+build-cpp-guard = { cmd = "bash -c 'source install/setup.bash && exec colcon build --build-base build/ros --base-paths cpp/guard --packages-select robot_vla_guard'", depends-on = ["build-interfaces"], inputs = ["interfaces/**/*", "cpp/guard/**/*"], outputs = ["install/robot_vla_guard/lib/robot_vla_guard/execution_guard"] }
+
+[dependencies]
+ros-jazzy-rclpy = "*"
+ros-jazzy-ros2cli = "*"
+ros-jazzy-ros2node = "*"
+ros-jazzy-ros2topic = "*"
+ros-jazzy-ros2run = "*"
+ros-jazzy-ros2pkg = "*"
+ros-jazzy-std-msgs = "*"
+colcon-common-extensions = "*"
+setuptools = "*"
+ros-jazzy-geometry-msgs = ">=5.3.8,<6"
+ros-jazzy-std-srvs = ">=5.3.8,<6"
+ros-jazzy-ros2service = ">=0.32.13,<0.33"
+ros2-rclcpp = ">=28.1.22,<29"
+ros2-sensor-msgs = ">=5.3.8,<6"
+ros2-rosidl-default-generators = ">=1.6.1,<2"

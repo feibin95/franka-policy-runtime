@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="790" viewBox="0 0 1080 790" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">Robot System V2 的三层闭环</title>
+  <desc id="desc">RPent 根据自然语言和上一站的实测结果决定下一站。MotionClient 通过 ROS 2 Action 向 System 1 下发单站目标，由 System 1 依据实测反馈确认到位并保持。System 1 中，LeRobot PolicyRunner 调用 ACT 预测 50 步。TrajectoryScheduler 按执行反馈采样并生成最多 10 个定时目标。System 0 独占正在执行的轨迹，每 10 毫秒更新控制并反馈。</desc>
+  <defs>
+    <marker id="down" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1 L9 5 L1 9Z" fill="#263f59"/></marker>
+    <marker id="up" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1 L9 5 L1 9Z" fill="#087565"/></marker>
+    <style>
+      text{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#19334a}
+      .h{font-size:26px;font-weight:650}
+      .title{font-size:23px;font-weight:650}
+      .s{font-size:18px;fill:#3f586b}
+      .label{font-size:18px;font-weight:500}
+      .green{fill:#087565}
+      .white{fill:#fff}
+      .down{fill:none;stroke:#263f59;stroke-width:2.4;marker-end:url(#down)}
+      .up{fill:none;stroke:#087565;stroke-width:2.4;marker-end:url(#up)}
+    </style>
+  </defs>
+  <rect width="1080" height="790" fill="white"/>
+  <text x="48" y="49" class="h">Robot System V2</text>
+  <text x="1032" y="48" text-anchor="end" class="s">单轴仿真　/　自然语言任务</text>
+  <rect x="48" y="78" width="984" height="92" rx="14" fill="#203f59"/>
+  <text x="78" y="116" class="title white">System 2   ·   RPent</text>
+  <text x="78" y="147" class="s white">根据指令与上一次结果选择下一步</text>
+  <text x="504" y="110" text-anchor="middle" class="s white">move_to(position_m)</text>
+  <path d="M410 119 H590 M580 112 L590 119 L580 126" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M590 136 H410 M420 129 L410 136 L420 143" fill="none" stroke="#adeadd" stroke-width="2"/>
+  <text x="504" y="158" text-anchor="middle" class="s" style="font-size:16px;fill:#adeadd">单站结果</text>
+  <text x="626" y="116" class="title white">MotionClient</text>
+  <text x="626" y="147" class="s white">调用单站运动 Action</text>
+  <path d="M628 170 V239" class="down"/>
+  <text x="606" y="212" text-anchor="end" class="label">/policy/move_to · 目标、取消</text>
+  <path d="M986 242 V173" class="up"/>
+  <text x="965" y="212" text-anchor="end" class="label green">Action · 实测反馈与结果</text>
+  <rect x="48" y="242" width="984" height="234" rx="14" fill="#eaf7f3" stroke="#77b4a8" stroke-width="1.5"/>
+  <text x="78" y="282" class="h green">System 1   ·   Policy Runtime</text>
+  <text x="1000" y="280" text-anchor="end" class="s">实测站稳 0.5 s，确认保持后返回</text>
+  <rect x="78" y="309" width="307" height="136" rx="11" fill="white" stroke="#b0d6cc"/>
+  <text x="102" y="348" class="title">LeRobot PolicyRunner</text>
+  <text x="102" y="384" class="s">推理线程 · 处理观测并运行 ACT</text>
+  <text x="102" y="414" class="s">每次预测 50 个相对位移</text>
+  <rect x="695" y="309" width="307" height="136" rx="11" fill="white" stroke="#b0d6cc"/>
+  <text x="719" y="348" class="title">TrajectoryScheduler</text>
+  <text x="719" y="384" class="s">ROS 主线程 · 按剩余时间采样</text>
+  <text x="719" y="414" class="s">暂存一份候选，按进度对齐</text>
+  <path d="M386 359 H692" class="down"/>
+  <text x="540" y="345" text-anchor="middle" class="label">50 步动作块</text>
+  <path d="M694 417 H388" class="up"/>
+  <text x="540" y="403" text-anchor="middle" class="label green">当前位置 + 本站目标</text>
+  <path d="M182 476 V551" class="down"/>
+  <text x="203" y="521" class="label">候选轨迹 · 最多 10 点，间隔 50 ms</text>
+  <path d="M896 554 V479" class="up"/>
+  <text x="875" y="521" text-anchor="end" class="label green">实测位置、速度与执行进度</text>
+  <rect x="48" y="554" width="984" height="97" rx="14" fill="#eef4fb" stroke="#a2b9d1"/>
+  <text x="78" y="595" class="title">System 0   ·   ros2_control 或 Python 执行端</text>
+  <text x="78" y="628" class="s">独占正在执行的轨迹，每 10 ms 控制并反馈，轨迹耗尽时保持末点</text>
+  <path d="M182 651 V712" class="down"/>
+  <text x="203" y="689" class="label">write()　位置、速度或力</text>
+  <path d="M896 715 V654" class="up"/>
+  <text x="875" y="689" text-anchor="end" class="label green">read()　位置和速度</text>
+  <rect x="48" y="715" width="984" height="60" rx="12" fill="#f4f6f8" stroke="#c1ccd4"/>
+  <text x="78" y="753" class="title">Robot   ·   单轴仿真</text>
+  <text x="999" y="752" text-anchor="end" class="s">自研动力学或 MuJoCo</text>
+</svg>

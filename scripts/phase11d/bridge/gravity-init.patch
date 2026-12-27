@@ -1,0 +1,13 @@
+--- a/src/cartesian_controller.cpp
++++ b/src/cartesian_controller.cpp
+@@ -644,6 +644,10 @@
+   pinocchio::forwardKinematics(model_, data_, q_pin, dq);
+   pinocchio::updateFramePlacements(model_, data_);
+ 
++  if (params_.use_gravity_compensation) {
++    tau_previous = pinocchio::computeGeneralizedGravity(model_, data_, q_pin);
++  }
++
+   end_effector_pose = data_.oMf[end_effector_frame_id];
+ 
+   target_position_ = end_effector_pose.translation();

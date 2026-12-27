@@ -1,0 +1,82 @@
+--- a/src/cartesian_controller.cpp
++++ b/src/cartesian_controller.cpp
+@@ -22,6 +22,9 @@
+ #include <std_msgs/msg/float64_multi_array.hpp>
+ 
+ #include <crisp_controllers/cartesian_controller.hpp>
++#include <array>
++#include <cstdint>
++
+ #include <crisp_controllers/pch.hpp>
+ #include <crisp_controllers/utils/friction_model.hpp>
+ #include <crisp_controllers/utils/joint_limits.hpp>
+@@ -37,6 +40,29 @@
+ #include <hardware_interface/introspection.hpp>
+ #endif
+ 
++namespace {
++uint64_t target_callbacks = 0;
++uint64_t target_consumed = 0;
++uint64_t osc_updates = 0;
++std::array<double, 28> latest_components{};
++}
++
++extern "C" __attribute__((visibility("default"))) uint64_t phase11d_target_callbacks() {
++  return target_callbacks;
++}
++
++extern "C" __attribute__((visibility("default"))) uint64_t phase11d_target_consumed() {
++  return target_consumed;
++}
++
++extern "C" __attribute__((visibility("default"))) uint64_t phase11d_osc_updates() {
++  return osc_updates;
++}
++
++extern "C" __attribute__((visibility("default"))) const double * phase11d_torque_components() {
++  return latest_components.data();
++}
++
+ namespace crisp_controllers {
+ 
+ controller_interface::InterfaceConfiguration
+@@ -72,6 +98,7 @@
+   // Check if new targets available
+   if (new_target_pose_) {
+     parse_target_pose_();
++    ++target_consumed;
+     new_target_pose_ = false;
+   }
+   if (new_target_joint_) {
+@@ -170,6 +197,7 @@
+ 
+   if (params_.use_operational_space) {
+     tau_task << J.transpose() * Mx * (stiffness * error - damping * (J * dq));
++    ++osc_updates;
+   } else {
+     tau_task << J.transpose() * (stiffness * error - damping * (J * dq));
+   }
+@@ -205,6 +233,15 @@
+   tau_gravity = params_.use_gravity_compensation
+     ? pinocchio::computeGeneralizedGravity(model_, data_, q_pin)
+     : Eigen::VectorXd::Zero(model_.nv);
++
++  if (model_.nv == 7) {
++    for (int i = 0; i < 7; ++i) {
++      latest_components[i] = tau_task[i];
++      latest_components[7 + i] = tau_nullspace[i];
++      latest_components[14 + i] = tau_gravity[i];
++      latest_components[21 + i] = tau_coriolis[i];
++    }
++  }
+ 
+   tau_wrench << J.transpose() * target_wrench_;
+ 
+@@ -384,6 +421,7 @@
+     }
+     target_pose_buffer_.writeFromNonRT(msg);
+     new_target_pose_ = true;
++    ++target_callbacks;
+   };
+ 
+   auto target_joint_callback =

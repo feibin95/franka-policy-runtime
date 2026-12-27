@@ -1,0 +1,12 @@
+<library path="single_axis_hardware">
+  <class name="single_axis_control/SingleAxisHardware"
+         type="single_axis_control::SingleAxisHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>Independent Euler joints for the V2 slider and wrist.</description>
+  </class>
+  <class name="single_axis_control/MujocoHardware"
+         type="single_axis_control::MujocoHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>MuJoCo slide and hinge joints with position, velocity and effort commands.</description>
+  </class>
+</library>

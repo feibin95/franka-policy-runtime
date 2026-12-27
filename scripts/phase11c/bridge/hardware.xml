@@ -1,0 +1,6 @@
+<library path="phase11c_ports">
+  <class name="phase11c/LiberoPorts" type="phase11c::LiberoPorts"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>LIBERO joint feedback with exclusive Cartesian pose or joint position and velocity commands.</description>
+  </class>
+</library>

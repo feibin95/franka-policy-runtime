@@ -1,0 +1,61 @@
+[workspace]
+name = "ros2-policy-demo"
+version = "0.1.0"
+channels = ["https://prefix.dev/robostack-jazzy", "https://prefix.dev/conda-forge"]
+platforms = [{ name = "osx-arm64-macos-14-0", platform = "osx-arm64", macos = "14.0" }]
+
+[tasks]
+verify-system1 = { depends-on = ["build-jtc"], cmd = "bash scripts/verify_system1.sh" }
+build-jtc = "colcon build --base-paths src --packages-up-to robot_policy_demo single_axis_control"
+demo-modes = { depends-on = ["build-jtc"], cmd = """bash -c 'source install/setup.bash && exec python -u scripts/run_modes.py "$@"' --""" }
+verify-modes = { depends-on = ["build-jtc"], cmd = """bash -c 'source install/setup.bash && exec python -u scripts/verify_modes.py "$@"' --""" }
+verify-hardware = { depends-on = ["build-jtc"], cmd = """bash -c 'source install/setup.bash && ctest --test-dir build/single_axis_control --output-on-failure && exec python -u scripts/verify_hardware.py'""" }
+demo-control = { depends-on = ["build-jtc"], cmd = """bash -c 'source install/setup.bash && exec python -u scripts/run_demo.py --system0 ros2_control "$@"' --""" }
+verify-rpent = { depends-on = ["build-jtc"], cmd = """bash -c 'source install/setup.bash && exec python -u scripts/verify_rpent.py "$@"' --""" }
+verify-goals = { depends-on = ["build-jtc"], cmd = """bash -c 'source install/setup.bash && exec python -u scripts/verify_goals.py "$@"' --""" }
+demo-jtc = { depends-on = ["build-jtc"], cmd = """bash -c 'source install/setup.bash && exec python -u scripts/run_demo.py --system0 ros2_control --controller jtc_effort "$@"' --""" }
+plot-modes = { cmd = "uv run --python 3.12 --script scripts/plot_modes.py", env = { PYTHONPATH = "" } }
+plot-controllers = { cmd = "uv run --python 3.12 --script scripts/plot_controllers.py", env = { PYTHONPATH = "" } }
+verify-controllers = { depends-on = ["build-jtc"], cmd = "bash scripts/verify_controllers.sh" }
+verify-jtc = { depends-on = ["build-jtc"], cmd = """bash -c 'source install/setup.bash && ctest --test-dir build/single_axis_control --output-on-failure && python scripts/verify_integrated_robot.py --system0 ros2_control --delay 100 --output artifacts/jtc/fast.json && python scripts/verify_integrated_robot.py --system0 ros2_control --delay 400 --output artifacts/jtc/slow.json && python scripts/compare_jtc_tracking.py'""" }
+measure-system0 = { cmd = "python scripts/measure_system0.py && uv run --python 3.12 --script scripts/plot_system0_performance.py artifacts/system0-performance.csv artifacts/system0-performance.png", env = { PYTHONPATH = "src/robot_policy_demo" } }
+verify-integrated = { depends-on = ["build-demo"], cmd = """bash -c 'source install/setup.bash && (cd src/robot_policy_demo && ../../scripts/policy_python.sh -m pytest -q test) && python scripts/verify_integrated_robot.py && python scripts/verify_integrated_robot.py --delay 100 --output artifacts/integrated-runtime-fast.json'""" }
+plot-trajectory = { cmd = "uv run --python 3.12 --script scripts/compare_trajectory_tracking.py", env = { PYTHONPATH = "src/robot_policy_demo" } }
+verify-system0 = { cmd = "python -m pytest -q src/robot_policy_demo/test/test_system0.py", env = { PYTHONPATH = "src/robot_policy_demo" } }
+demo-system0 = { cmd = "uv run --python 3.12 --script scripts/run_system0.py", env = { PYTHONPATH = "src/robot_policy_demo" } }
+verify-dynamics = { cmd = "python -m pytest -q src/robot_policy_demo/test/test_single_axis_dynamics.py && python scripts/log_single_axis_dynamics.py", env = { PYTHONPATH = "src/robot_policy_demo" } }
+benchmark-inference = { depends-on = ["build-demo"], cmd = """bash -c 'source install/setup.bash && exec python -u scripts/benchmark_inference.py "$@"' --""" }
+verify-switch = { depends-on = ["build-demo"], cmd = "bash -c 'source install/setup.bash && exec python -u scripts/verify_switch.py'" }
+verify-direct-faults = { depends-on = ["build-demo"], cmd = "bash -c 'source install/setup.bash && exec python -u scripts/verify_direct_recovery.py'" }
+build-demo = "colcon build --base-paths src --packages-up-to robot_policy_demo"
+demo = { depends-on = ["build-demo"], cmd = """bash -c 'source install/setup.bash && exec python -u scripts/run_demo.py "$@"' --""" }
+demo-fault = { depends-on = ["build-demo"], cmd = "bash -c 'source install/setup.bash && exec python -u scripts/verify_faults.py --demo'" }
+verify-faults = { depends-on = ["build-demo"], cmd = "bash -c 'source install/setup.bash && python -u scripts/test_invalid_displacement.py && exec python -u scripts/verify_faults.py'" }
+verify-scheduler = { depends-on = ["build-demo"], cmd = "bash -c 'source install/setup.bash && exec python -u scripts/verify_scheduler.py'" }
+
+[dependencies]
+ros-jazzy-rclpy = "*"
+ros-jazzy-ros2cli = "*"
+ros-jazzy-ros2node = "*"
+ros-jazzy-ros2topic = "*"
+ros-jazzy-ros2run = "*"
+ros-jazzy-ros2pkg = "*"
+ros-jazzy-std-msgs = "*"
+colcon-common-extensions = "*"
+setuptools = "*"
+ros-jazzy-geometry-msgs = ">=5.3.8,<6"
+ros-jazzy-std-srvs = ">=5.3.8,<6"
+ros-jazzy-ros2service = ">=0.32.13,<0.33"
+ros2-rosidl-default-generators = ">=1.6.1,<2"
+ros-jazzy-joint-trajectory-controller = "==4.43.1"
+ros-jazzy-controller-manager = "==4.50.0"
+ros-jazzy-hardware-interface = "==4.50.0"
+ros-jazzy-robot-state-publisher = ">=3.3.4,<4"
+ros-jazzy-ros2controlcli = ">=4.50.0,<5"
+ros-jazzy-ament-cmake = ">=2.5.7,<3"
+ros-jazzy-ros2-control-cmake = ">=0.4.0,<0.5"
+cmake = ">=4.5.1,<5"
+ninja = ">=1.13.2,<2"
+ros-jazzy-forward-command-controller = "==4.43.1"
+ros-jazzy-joint-state-broadcaster = "==4.43.1"
+libmujoco = ">=3.3,<4"

@@ -1,0 +1,24 @@
+/crisp_osc:
+  ros__parameters:
+    use_sim_time: true
+    joints:
+      - robot0_joint1
+      - robot0_joint2
+      - robot0_joint3
+      - robot0_joint4
+      - robot0_joint5
+      - robot0_joint6
+      - robot0_joint7
+    base_frame: arm_base
+    end_effector_frame: control_point
+    topics.target_pose: /target_pose
+    use_operational_space: true
+    stop_commands: false
+    use_gravity_compensation: true
+    use_coriolis_compensation: true
+    # Same translational stiffness as the OSC_POSE policy environment.
+    task.k_pos_x: 150.0
+    task.k_pos_y: 150.0
+    task.k_pos_z: 150.0
+    # 500 Hz simulation. Output EMA 0.5 limits the resulting change to 1 Nm/tick.
+    max_delta_tau: 2.0

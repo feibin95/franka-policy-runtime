@@ -1,0 +1,20 @@
+{
+  "execution_id": "ebd9c592da2140baac852c2fcf9402c8",
+  "t4": 301598.975743625,
+  "reason": "user_cancelled",
+  "evidence": {
+    "execution_id": "ebd9c592da2140baac852c2fcf9402c8",
+    "accepted": 9,
+    "completed": 9,
+    "pending": null,
+    "stopped": true,
+    "backend_stopped": true,
+    "confirmed": true,
+    "reason": "user_cancelled",
+    "last_step": 8,
+    "execution_uncertain": false,
+    "fired": true,
+    "inference_draining": false,
+    "t0": 301598.487339291
+  }
+}

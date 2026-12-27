@@ -1,0 +1,59 @@
+--- a/src/cartesian_controller.cpp
++++ b/src/cartesian_controller.cpp
+@@ -22,6 +22,7 @@
+ #include <std_msgs/msg/float64_multi_array.hpp>
+ 
+ #include <crisp_controllers/cartesian_controller.hpp>
++#include <algorithm>
+ #include <array>
+ #include <cstdint>
+ 
+@@ -45,6 +46,9 @@
+ uint64_t target_consumed = 0;
+ uint64_t osc_updates = 0;
+ std::array<double, 28> latest_components{};
++std::array<double, 7> requested_armature{};
++std::array<double, 7> applied_armature{};
++bool armature_configured = false;
+ }
+ 
+ extern "C" __attribute__((visibility("default"))) uint64_t phase11d_target_callbacks() {
+@@ -61,6 +65,15 @@
+ 
+ extern "C" __attribute__((visibility("default"))) const double * phase11d_torque_components() {
+   return latest_components.data();
++}
++
++extern "C" __attribute__((visibility("default"))) void phase11d_set_armature(const double * values) {
++  std::copy_n(values, requested_armature.size(), requested_armature.begin());
++  armature_configured = false;
++}
++
++extern "C" __attribute__((visibility("default"))) const double * phase11d_applied_armature() {
++  return armature_configured ? applied_armature.data() : nullptr;
+ }
+ 
+ namespace crisp_controllers {
+@@ -343,6 +356,22 @@
+ 
+   Eigen::VectorXd q_locked = Eigen::VectorXd::Zero(raw_model_.nq);
+   model_ = pinocchio::buildReducedModel(raw_model_, list_of_joints_to_lock_by_id, q_locked);
++  if (params_.joints.size() != requested_armature.size() ||
++      model_.nv != static_cast<Eigen::Index>(requested_armature.size())) {
++    RCLCPP_ERROR(get_node()->get_logger(), "Expected seven single-DoF armature entries.");
++    return CallbackReturn::ERROR;
++  }
++  for (size_t i = 0; i < requested_armature.size(); ++i) {
++    const auto joint_id = model_.getJointId(params_.joints[i]);
++    const auto & joint = model_.joints[joint_id];
++    if (joint.nv() != 1) {
++      RCLCPP_ERROR(get_node()->get_logger(), "Expected a single-DoF joint for armature.");
++      return CallbackReturn::ERROR;
++    }
++    model_.armature[joint.idx_v()] = requested_armature[i];
++    applied_armature[i] = model_.armature[joint.idx_v()];
++  }
++  armature_configured = true;
+   data_ = pinocchio::Data(model_);
+ 
+   for (int joint_id = 0; joint_id < model_.njoints; joint_id++) {

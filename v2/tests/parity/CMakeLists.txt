@@ -1,0 +1,5 @@
+add_executable(vla_native_replay replay.cpp)
+target_link_libraries(vla_native_replay PRIVATE vla_sim)
+
+add_executable(vla_policy_verify verify_policy.cpp)
+target_link_libraries(vla_policy_verify PRIVATE vla_policy)

@@ -1,0 +1,12 @@
+<library path="single_axis_jtc">
+  <class name="single_axis_control/TimedTrajectoryController"
+         type="single_axis_control::TimedTrajectoryController"
+         base_class_type="controller_interface::ControllerInterface">
+    <description>TimedTrajectory and execution feedback adapter for the position or effort JTC.</description>
+  </class>
+  <class name="single_axis_control/TimedForwardController"
+         type="single_axis_control::TimedForwardController"
+         base_class_type="controller_interface::ControllerInterface">
+    <description>Timed position setpoints for the Forward Command Controller.</description>
+  </class>
+</library>

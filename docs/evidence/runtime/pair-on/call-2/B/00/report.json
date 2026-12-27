@@ -1,0 +1,76 @@
+{
+  "backend": "smolwam",
+  "device": "mps",
+  "revision": "c269c6e3a9c113b2b04187daf977c09486e2eadc",
+  "code": "dde1e5bfe35c439499343c6d70e9cd32c96d0b36",
+  "model_sha256": "dd1f0341e2718fc8eaf616401c83b1a376d0780d34d31a825d8053180c25772a",
+  "config_sha256": "b3916f24e4597611dd5ca99f46d0d9f3cd40a51919840d3cef92538bd7a54d99",
+  "chunk_size": 16,
+  "horizon": 16,
+  "proprio_dim": 9,
+  "dtype": "torch.float32",
+  "group": "B",
+  "initial_state_id": 0,
+  "seed": 42,
+  "suite": "libero_10",
+  "task_id": 1,
+  "control_mode": "relative",
+  "frequency": 20,
+  "execution_id": "81477545b43746a9b946fcd167f0dd6d",
+  "task": "pick up the butter and place it in the basket",
+  "prefetch": false,
+  "steps": 5,
+  "wall_s": 1.0364407090237364,
+  "simulation_s": 0.24999999999997247,
+  "success": false,
+  "controller": "OSC_POSE",
+  "execution": {
+    "backend": "ManagedSession",
+    "epoch": 2,
+    "calls": 5,
+    "completed": 5,
+    "unknown": false,
+    "manager": {
+      "mode": "osc",
+      "activation": {
+        "request": "osc",
+        "mode": "osc",
+        "accepted": true,
+        "sim_s": 7.599999999999385,
+        "active_count": 1,
+        "claimed_interfaces": 12,
+        "tick": 3550,
+        "accepted_total": 142
+      },
+      "jtc_profile": null,
+      "release": {
+        "request": "off",
+        "mode": "off",
+        "accepted": true,
+        "sim_s": 7.8499999999993575,
+        "active_count": 0,
+        "claimed_interfaces": 0,
+        "tick": 3675,
+        "accepted_total": 147
+      },
+      "ticks": 125,
+      "targets": 5
+    }
+  },
+  "events": [
+    {
+      "epoch": 2,
+      "request_step": 0,
+      "return_step": 0,
+      "request_queue": 0,
+      "activation_step": 0,
+      "discarded_tail": 0,
+      "first_index": 0,
+      "old_remaining": 0,
+      "length": 16,
+      "reason": "empty",
+      "lead_s": 0.35000000000000003,
+      "round_trip_s": 0.8131148749962449
+    }
+  ]
+}

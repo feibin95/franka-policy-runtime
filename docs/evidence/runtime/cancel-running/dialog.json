@@ -1,0 +1,70 @@
+{
+  "episode_id": "cancel-running-final",
+  "backend": "smolwam",
+  "arm_backend": "osc",
+  "prefetch": true,
+  "fault": "during_prediction",
+  "interrupt_second": false,
+  "recovery_enabled": false,
+  "warmup": 10,
+  "turns": [
+    {
+      "request": "把盘子和小烤盅之间的黑碗放到盘子上。",
+      "number": 1,
+      "calls": [
+        {
+          "operation": "observe",
+          "instruction": "",
+          "admitted": true
+        },
+        {
+          "operation": "execute",
+          "instruction": "pick up the black bowl between the plate and the small ramekin and place it on the plate",
+          "admitted": true
+        }
+      ]
+    }
+  ],
+  "executions": [
+    {
+      "episode_id": "cancel-running-final",
+      "call": 1,
+      "task_id": "3c09c97e204c49b393bc1fafd21496b4",
+      "execution_id": "ebd9c592da2140baac852c2fcf9402c8",
+      "epoch": 1,
+      "instruction": "pick up the black bowl between the plate and the small ramekin and place it on the plate",
+      "target": "environment",
+      "steps": 9,
+      "global_step": 9,
+      "budget": 280,
+      "stop": "user_cancelled",
+      "pending": 0,
+      "queue_after": 0,
+      "native_success": false,
+      "terminated": false,
+      "truncated": false,
+      "both_in_basket": false,
+      "target_success": false,
+      "recovery_left": 0,
+      "execution_uncertain": false,
+      "before": {
+        "global_step": 0,
+        "sim_time_s": 0.5000000000000003,
+        "state_sha256": "28cab2b23ce3634b0900e87f97d3b6827e73cc136141210de63aafa9df6ffd7b",
+        "rgb_sha256": "9f5703f3f08d53d0ff659891870654eabec0420eb8ccbef66bc269a523a22a2e",
+        "image_sha256": "a6b077f35cd5195124ec5f5c92840c96178da35c10d1a08db0c0753345ce528b",
+        "wrist_sha256": "f8364c2166892a7c07f708c32332c5d5f72e864e84b7399df536e06edb35fdb7",
+        "objects": {}
+      },
+      "after": {
+        "global_step": 9,
+        "sim_time_s": 0.9500000000000007,
+        "state_sha256": "fc8f0232c64cc417633266459ed375c46985eec0202af28595360f0d29b4cf52",
+        "rgb_sha256": "ac9c553d3502287b4e852f865ecddb29adfbc2c39051bdc363d23a83c1a15a3b",
+        "image_sha256": "2a37de303b68280ae26852fa9b42b131d6f14d7bdcfcbb5024082755274e5567",
+        "wrist_sha256": "a1c850f98b04984186f1c54e91c50594b19567bb183ca129f8651fe0ee4d2e98",
+        "objects": {}
+      }
+    }
+  ]
+}

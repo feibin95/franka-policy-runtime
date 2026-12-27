@@ -1,0 +1,3 @@
+builtin_interfaces/Time captured_at
+uint64 generation
+uint64 observation_id

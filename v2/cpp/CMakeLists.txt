@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.20)
+project(vla_native LANGUAGES C CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin")
+if(NOT IS_DIRECTORY "${VLA_SITE_PACKAGES}")
+  message(FATAL_ERROR "Set VLA_SITE_PACKAGES to the reference environment's site-packages directory")
+endif()
+add_subdirectory(policy)
+add_subdirectory(sim)
+add_subdirectory(nodes)
+add_subdirectory(${CMAKE_CURRENT_SOURCE_DIR}/../tests/parity ${CMAKE_CURRENT_BINARY_DIR}/parity)

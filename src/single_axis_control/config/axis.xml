@@ -1,0 +1,17 @@
+<mujoco model="single_axis">
+  <option timestep="0.01" integrator="Euler" gravity="0 0 0"/>
+  <default>
+    <geom contype="0" conaffinity="0"/>
+  </default>
+  <worldbody>
+    <geom type="box" pos="0 0 -0.08" size="1.5 0.05 0.025" rgba="0.3 0.34 0.4 1"/>
+    <body name="carriage">
+      <geom type="box" size="0.13 0.08 0.055" rgba="0.15 0.5 0.84 1"/>
+      <inertial pos="0 0 0" mass="1" diaginertia="1 1 1"/>
+      <joint name="axis" type="slide" axis="1 0 0"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="axis_motor" joint="axis"/>
+  </actuator>
+</mujoco>

@@ -1,0 +1,76 @@
+{
+  "backend": "smolwam",
+  "device": "mps",
+  "revision": "c269c6e3a9c113b2b04187daf977c09486e2eadc",
+  "code": "dde1e5bfe35c439499343c6d70e9cd32c96d0b36",
+  "model_sha256": "dd1f0341e2718fc8eaf616401c83b1a376d0780d34d31a825d8053180c25772a",
+  "config_sha256": "b3916f24e4597611dd5ca99f46d0d9f3cd40a51919840d3cef92538bd7a54d99",
+  "chunk_size": 16,
+  "horizon": 16,
+  "proprio_dim": 9,
+  "dtype": "torch.float32",
+  "group": "B",
+  "initial_state_id": 0,
+  "seed": 42,
+  "suite": "libero_spatial",
+  "task_id": 0,
+  "control_mode": "relative",
+  "frequency": 20,
+  "execution_id": "ebd9c592da2140baac852c2fcf9402c8",
+  "task": "pick up the black bowl between the plate and the small ramekin and place it on the plate",
+  "prefetch": true,
+  "steps": 9,
+  "wall_s": 4.710468415985815,
+  "simulation_s": 0.4500000000000004,
+  "success": false,
+  "controller": "OSC_POSE",
+  "execution": {
+    "backend": "ManagedSession",
+    "epoch": 1,
+    "calls": 9,
+    "completed": 9,
+    "unknown": false,
+    "manager": {
+      "mode": "osc",
+      "activation": {
+        "request": "osc",
+        "mode": "osc",
+        "accepted": true,
+        "sim_s": 0.5000000000000003,
+        "active_count": 1,
+        "claimed_interfaces": 12,
+        "tick": 0,
+        "accepted_total": 0
+      },
+      "jtc_profile": null,
+      "release": {
+        "request": "off",
+        "mode": "off",
+        "accepted": true,
+        "sim_s": 0.9500000000000007,
+        "active_count": 0,
+        "claimed_interfaces": 0,
+        "tick": 225,
+        "accepted_total": 9
+      },
+      "ticks": 225,
+      "targets": 9
+    }
+  },
+  "events": [
+    {
+      "epoch": 1,
+      "request_step": 0,
+      "return_step": 0,
+      "request_queue": 0,
+      "activation_step": 0,
+      "discarded_tail": 0,
+      "first_index": 0,
+      "old_remaining": 0,
+      "length": 16,
+      "reason": "empty",
+      "lead_s": 0.35000000000000003,
+      "round_trip_s": 4.2014123749686405
+    }
+  ]
+}

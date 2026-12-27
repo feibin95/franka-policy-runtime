@@ -1,0 +1,20 @@
+{
+  "execution_id": "909833d782ca433087d102bd6853c708",
+  "t4": 301633.37564425,
+  "reason": "step_timeout",
+  "evidence": {
+    "execution_id": "909833d782ca433087d102bd6853c708",
+    "accepted": 5,
+    "completed": 5,
+    "pending": null,
+    "stopped": true,
+    "backend_stopped": true,
+    "confirmed": true,
+    "reason": "step_timeout",
+    "last_step": 4,
+    "execution_uncertain": false,
+    "fired": true,
+    "inference_draining": false,
+    "t0": 301633.288902916
+  }
+}

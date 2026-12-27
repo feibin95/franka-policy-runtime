@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>黑碗放盘 · 视觉判断与 LIBERO 对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:36px 22px;max-width:1210px;font:15px/1.6 system-ui,sans-serif;color:#1c3035;background:#f5f6f4}
+small,header span,footer{color:#52666a;font-size:13px}
+h1{font-size:clamp(24px,3.2vw,34px);margin:5px 0} h2{font-size:17px;margin:4px 0}p{margin:4px 0}
+input{accent-color:#006657;margin:20px 5px 16px 0}label,summary{cursor:pointer}label{margin-right:18px}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+article{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #dce3e0;border-radius:14px;overflow:hidden}
+header,section,details,aside{padding:12px 16px}header{display:flex;justify-content:space-between;align-items:center}
+.frames img{display:block;width:100%;height:auto}section{flex:1}
+aside{background:#e2f2e9;color:#114e40;font-size:14px}
+aside:not(.match){background:#f1eee7;color:#544f44}
+aside.false_positive,aside.false_negative{background:#ffe8d8;color:#883407}
+aside strong{font-size:16px}details{font-size:13px;color:#39595e;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#start:not(:checked)~main .initial,#start:checked~main .current,#start:checked~main header span,
+#reveal:not(:checked)~.truth,#reveal:not(:checked)~main .truth{display:none}
+#start:checked~main header:after{content:'第 0 步';font-size:13px;color:#52666a}
+.counts{display:flex;gap:8px 21px;flex-wrap:wrap;margin:18px 0 8px}.counts b{font-variant-numeric:tabular-nums}
+footer{margin-top:16px} @media(max-width:800px){main{grid-template-columns:1fr}body{max-width:520px;padding:20px 12px}label{font-size:14px;margin-right:8px}}
+</style>
+<body>
+<small>机器人系统　/　阶段 08.3　·　LIBERO Spatial　任务 0</small>
+<h1>黑碗放到盘子上了吗？</h1>
+<p>任务是把盘子和小烤盅之间的黑碗放到盘子上。每次独立判断只提供任务、初始画面与当前画面。</p>
+<input id="start" type="checkbox"><label for="start">对照初始画面</label>
+<input id="reveal" type="checkbox" checked><label for="reveal">显示环境结果</label>
+<main><!--cards--></main>
+<div class="truth counts"><!--counts--></div>
+<p class="truth">本任务要求黑碗中心不低于盘子中心、两者接触，且水平中心距小于 30 mm。环境结果取自对应步的 LIBERO 成功标志。距离仅用于事后解释。</p>
+<footer>切换图片仅用于辨认目标碗，模型判断始终对应各回合的最后一帧。三个样本用于检查流程，不估计总体准确率。</footer>
+</body></html>
