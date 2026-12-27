@@ -1,0 +1,75 @@
+{
+  "accepted": true,
+  "request": "把桌面所有的东西都逐一放到篮子里。",
+  "image_sha256": "a166fbe7cebfc920210f1c80b136b18868e1782d9da5d27954dbfa581a6b1442",
+  "model": "gpt-6.2-sol",
+  "targets": [
+    "cream_cheese",
+    "butter",
+    "tomato_sauce",
+    "alphabet_soup",
+    "milk",
+    "orange_juice",
+    "ketchup"
+  ],
+  "evidence": "白衬编织篮在右侧，先取前沿无遮挡的奶油奶酪和黄油，再取中排靠篮的番茄酱罐和蓝标字母汤罐，最后取较高的牛奶盒、橙汁盒和后排番茄沙司瓶，以减少擦碰。",
+  "object_vocabulary": [
+    "alphabet_soup",
+    "butter",
+    "cream_cheese",
+    "ketchup",
+    "milk",
+    "orange_juice",
+    "tomato_sauce"
+  ],
+  "sdk": {
+    "events": [
+      {
+        "tool": "observe_scene",
+        "id": "exec-b026af46-4da5-44fc-b398-39731c531a7e",
+        "status": "completed",
+        "arguments": {},
+        "completed_at_ms": 1798381151319,
+        "image_sha256": [
+          "a166fbe7cebfc920210f1c80b136b18868e1782d9da5d27954dbfa581a6b1442"
+        ]
+      },
+      {
+        "tool": "finish",
+        "id": "exec-5cd2612d-0fe5-4591-8a71-e3e8355a2a1d",
+        "status": "completed",
+        "arguments": {
+          "decision": "plan",
+          "targets": [
+            "cream_cheese",
+            "butter",
+            "tomato_sauce",
+            "alphabet_soup",
+            "milk",
+            "orange_juice",
+            "ketchup"
+          ],
+          "evidence": "白衬编织篮在右侧，先取前沿无遮挡的奶油奶酪和黄油，再取中排靠篮的番茄酱罐和蓝标字母汤罐，最后取较高的牛奶盒、橙汁盒和后排番茄沙司瓶，以减少擦碰。"
+        },
+        "completed_at_ms": 1798381162170,
+        "image_sha256": []
+      }
+    ],
+    "finish_started_ms": 1798381162166
+  },
+  "model_finish": {
+    "_finish": true,
+    "decision": "plan",
+    "targets": [
+      "cream_cheese",
+      "butter",
+      "tomato_sauce",
+      "alphabet_soup",
+      "milk",
+      "orange_juice",
+      "ketchup"
+    ],
+    "evidence": "白衬编织篮在右侧，先取前沿无遮挡的奶油奶酪和黄油，再取中排靠篮的番茄酱罐和蓝标字母汤罐，最后取较高的牛奶盒、橙汁盒和后排番茄沙司瓶，以减少擦碰。"
+  },
+  "stop_reason": "finish"
+}
