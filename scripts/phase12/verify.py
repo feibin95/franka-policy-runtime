@@ -1,4 +1,5 @@
 """Recheck published simulation receipts without a model, credentials or ROS."""
+from hashlib import sha256
 from pathlib import Path
 
 from scripts.phase12.audit import audit, read
@@ -21,9 +22,48 @@ def check_scheduling():
         print(f"Scene {state:02}   queue wait (s)   sync {waits[0]:.3f}   prefetch {waits[1]:.3f}")
 
 
+def check_tabletop():
+    """Verify tool receipts, scene continuity and the original two-camera videos."""
+    folder = EVIDENCE.parent / 'tabletop'
+    for name, video, frames in (
+        ('tidy-03', 'tabletop-raw.mp4', ['after-1', 'after-2']),
+        ('tidy-interrupt', 'tabletop-interrupt-raw.mp4', ['after-1', 'interrupted', 'recovered']),
+    ):
+        data = read(folder / f'{name}.json')
+        first, task = data['turns']
+        assert not first['tools'] and first['actions_before'] == first['actions_after'] == 0
+        observe, *tools = task['tools']
+        runs = data['executions']
+        assert len(tools) == len(runs) == len(frames)
+        assert observe['tool'] == 'observe_scene' and observe['global_step'] == 0
+        assert observe['image_sha256'] == [sha256((folder / 'initial.png').read_bytes()).hexdigest()]
+        previous = observe
+        for i, (tool, run, frame) in enumerate(zip(tools, runs, frames)):
+            assert tool['tool'] == 'execute_wam' and tool['admitted'] and tool['status'] == 'completed'
+            assert [run['before']['image_sha256']] == previous['image_sha256']
+            assert run['before']['global_step'] == previous['global_step']
+            if i:
+                assert runs[i-1]['after'] == run['before']
+            assert run['model_inputs'] and all(block['text'] == tool['instruction'] == run['instruction']
+                                               for block in run['model_inputs'])
+            assert run['ticks'] == 25 * run['steps'] and run['pending'] == run['queue_after'] == 0
+            assert tool['global_step'] == run['after']['global_step'] == previous['global_step'] + run['steps']
+            assert tool['image_sha256'] == [run['after']['image_sha256']] == [
+                sha256((folder / f'{frame}.png').read_bytes()).hexdigest()]
+            previous = tool
+        if data['interrupt_second']:
+            assert runs[1]['interrupted'] and runs[1]['gripper_empty']
+            assert runs[0]['target'] != runs[1]['target'] == runs[2]['target']
+            assert [run['recovery_left'] for run in runs] == [1, 1, 0]
+        assert runs[-1]['native_success'] and runs[-1]['both_in_basket'] and not previous['verified_all']
+        assert sha256((folder.parents[1] / 'media' / video).read_bytes()).hexdigest() == data['original_video_sha256']
+        print(f"{name:15} {len(runs)} calls   {previous['global_step']} steps   images and video verified")
+
+
 def main():
     if not __debug__:
         raise SystemExit('Run without -O: the runtime auditor uses assertions.')
+    check_tabletop()
     check_scheduling()
     handoffs = []
     n_steps = n_calls = n_ticks = 0

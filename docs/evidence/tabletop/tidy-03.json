@@ -1,0 +1,274 @@
+{
+  "episode_id": "tidy-03",
+  "model": "gpt-6.2-sol",
+  "backend": "smolwam",
+  "arm_backend": "osc",
+  "warmup": 10,
+  "prefetch": false,
+  "interrupt_second": false,
+  "recovery_enabled": false,
+  "turns": [
+    {
+      "request": "帮我整理一下桌面。",
+      "reply": "你想整理哪些物品？分别放到哪里？",
+      "actions_before": 0,
+      "actions_after": 0,
+      "tools": []
+    },
+    {
+      "request": "把奶油奶酪盒和黄油都收进篮子里。",
+      "reply": "奶油奶酪盒和黄油都已入篮。奶油奶酪盒已放稳，黄油是否放稳尚未确认。",
+      "actions_before": 0,
+      "actions_after": 256,
+      "tools": [
+        {
+          "tool": "observe_scene",
+          "status": "completed",
+          "image_sha256": [
+            "4045792ca8a814d385375440c6394dc955474a5c0ef43fb9fd336be83726f42d"
+          ],
+          "admitted": true,
+          "instruction": "",
+          "evidence": "",
+          "global_step": 0
+        },
+        {
+          "tool": "execute_wam",
+          "status": "completed",
+          "image_sha256": [
+            "6027ce12f1d6d48101b6eeb7b75b51f9e534d6d10b82d4d843a38401f532b75d"
+          ],
+          "admitted": true,
+          "instruction": "pick up the cream cheese box and place it in the basket",
+          "evidence": "实拍中蓝白色奶油奶酪盒在牛奶盒右侧，红色黄油在桌面前方偏左，唯一的白布内衬编织篮在桌面左侧。",
+          "can_continue": true,
+          "step_confirmed": true,
+          "verified_all": false,
+          "progress": {
+            "butter": "篮外",
+            "cream_cheese": "在篮内且当前稳定"
+          },
+          "environment_success": false,
+          "global_step": 142,
+          "stop": "target_reached"
+        },
+        {
+          "tool": "execute_wam",
+          "status": "completed",
+          "image_sha256": [
+            "b8085a1cc05d2b3074c98630d27b7946b79a8270e7825bd1c2794c2063315c8d"
+          ],
+          "admitted": true,
+          "instruction": "pick up the butter and place it in the basket",
+          "evidence": "最新实拍中红色黄油仍在桌面前方偏左、罐头前方，白布内衬编织篮仍在左侧。",
+          "can_continue": false,
+          "step_confirmed": false,
+          "verified_all": false,
+          "progress": {
+            "butter": "在篮内，稳定性待核实",
+            "cream_cheese": "在篮内且当前稳定"
+          },
+          "environment_success": true,
+          "global_step": 256,
+          "stop": "both_in_basket"
+        }
+      ]
+    }
+  ],
+  "executions": [
+    {
+      "call": 1,
+      "target": "cream_cheese",
+      "execution_id": "319e8ccdf9644984ad27a18f2e622e1d",
+      "instruction": "pick up the cream cheese box and place it in the basket",
+      "steps": 142,
+      "global_step": 142,
+      "stop": "target_reached",
+      "target_success": true,
+      "native_success": false,
+      "both_in_basket": false,
+      "queue_after": 0,
+      "pending": 0,
+      "before": {
+        "global_step": 0,
+        "state_sha256": "ace7ae436f8630380788c0f21e9afe96faa5923f54e8d7441c26241b8224cce1",
+        "image_sha256": "4045792ca8a814d385375440c6394dc955474a5c0ef43fb9fd336be83726f42d",
+        "sim_time_s": 0.5000000000000003,
+        "objects": {
+          "butter": {
+            "in_basket": false,
+            "gripper_contact": false,
+            "stable_in_basket": false,
+            "linear_speed_m_s": 1.1617607061262844e-14
+          },
+          "cream_cheese": {
+            "in_basket": false,
+            "gripper_contact": false,
+            "stable_in_basket": false,
+            "linear_speed_m_s": 1.0984935726359011e-14
+          }
+        }
+      },
+      "after": {
+        "global_step": 142,
+        "state_sha256": "ba1a852f146b64a005440ad912a07f7a887098bcfe6c3ee4b2d8db86cf24cf9c",
+        "image_sha256": "6027ce12f1d6d48101b6eeb7b75b51f9e534d6d10b82d4d843a38401f532b75d",
+        "sim_time_s": 7.599999999999385,
+        "objects": {
+          "butter": {
+            "in_basket": false,
+            "gripper_contact": false,
+            "stable_in_basket": false,
+            "linear_speed_m_s": 1.1617607061261223e-14
+          },
+          "cream_cheese": {
+            "in_basket": true,
+            "gripper_contact": false,
+            "stable_in_basket": true,
+            "linear_speed_m_s": 3.129283584583473e-08
+          }
+        }
+      },
+      "model_inputs": [
+        {
+          "step": 0,
+          "text": "pick up the cream cheese box and place it in the basket"
+        },
+        {
+          "step": 16,
+          "text": "pick up the cream cheese box and place it in the basket"
+        },
+        {
+          "step": 32,
+          "text": "pick up the cream cheese box and place it in the basket"
+        },
+        {
+          "step": 48,
+          "text": "pick up the cream cheese box and place it in the basket"
+        },
+        {
+          "step": 64,
+          "text": "pick up the cream cheese box and place it in the basket"
+        },
+        {
+          "step": 80,
+          "text": "pick up the cream cheese box and place it in the basket"
+        },
+        {
+          "step": 96,
+          "text": "pick up the cream cheese box and place it in the basket"
+        },
+        {
+          "step": 112,
+          "text": "pick up the cream cheese box and place it in the basket"
+        },
+        {
+          "step": 128,
+          "text": "pick up the cream cheese box and place it in the basket"
+        }
+      ],
+      "ticks": 3550
+    },
+    {
+      "call": 2,
+      "target": "butter",
+      "execution_id": "89590b67072b44e0b12622d34f8d559b",
+      "instruction": "pick up the butter and place it in the basket",
+      "steps": 114,
+      "global_step": 256,
+      "stop": "both_in_basket",
+      "target_success": false,
+      "native_success": true,
+      "both_in_basket": true,
+      "queue_after": 0,
+      "pending": 0,
+      "before": {
+        "global_step": 142,
+        "state_sha256": "ba1a852f146b64a005440ad912a07f7a887098bcfe6c3ee4b2d8db86cf24cf9c",
+        "image_sha256": "6027ce12f1d6d48101b6eeb7b75b51f9e534d6d10b82d4d843a38401f532b75d",
+        "sim_time_s": 7.599999999999385,
+        "objects": {
+          "butter": {
+            "in_basket": false,
+            "gripper_contact": false,
+            "stable_in_basket": false,
+            "linear_speed_m_s": 1.1617607061261223e-14
+          },
+          "cream_cheese": {
+            "in_basket": true,
+            "gripper_contact": false,
+            "stable_in_basket": true,
+            "linear_speed_m_s": 3.129283584583473e-08
+          }
+        }
+      },
+      "after": {
+        "global_step": 256,
+        "state_sha256": "28f8850fe8d8fccacab91901f2834c1e86d1a9d0ff77750be8a1926f9b4e79a9",
+        "image_sha256": "b8085a1cc05d2b3074c98630d27b7946b79a8270e7825bd1c2794c2063315c8d",
+        "sim_time_s": 13.300000000001111,
+        "objects": {
+          "butter": {
+            "in_basket": true,
+            "gripper_contact": false,
+            "stable_in_basket": false,
+            "linear_speed_m_s": 1.1845443945287233
+          },
+          "cream_cheese": {
+            "in_basket": true,
+            "gripper_contact": false,
+            "stable_in_basket": true,
+            "linear_speed_m_s": 2.879964059483191e-14
+          }
+        }
+      },
+      "model_inputs": [
+        {
+          "step": 0,
+          "text": "pick up the butter and place it in the basket"
+        },
+        {
+          "step": 16,
+          "text": "pick up the butter and place it in the basket"
+        },
+        {
+          "step": 32,
+          "text": "pick up the butter and place it in the basket"
+        },
+        {
+          "step": 48,
+          "text": "pick up the butter and place it in the basket"
+        },
+        {
+          "step": 64,
+          "text": "pick up the butter and place it in the basket"
+        },
+        {
+          "step": 80,
+          "text": "pick up the butter and place it in the basket"
+        },
+        {
+          "step": 96,
+          "text": "pick up the butter and place it in the basket"
+        },
+        {
+          "step": 112,
+          "text": "pick up the butter and place it in the basket"
+        }
+      ],
+      "ticks": 2850
+    }
+  ],
+  "simulation": {
+    "suite": "libero_10",
+    "task_id": 1,
+    "initial_state_id": 0,
+    "seed": 42,
+    "frequency": 20,
+    "controller": "OSC_POSE",
+    "control_mode": "relative",
+    "revision": "c269c6e3a9c113b2b04187daf977c09486e2eadc",
+    "chunk_size": 16
+  },
+  "original_video_sha256": "58820161149a6c87b1a4059e383f4cc827663c2356b0afa60855768c041c054a"
+}

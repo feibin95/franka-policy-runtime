@@ -1,0 +1,48 @@
+{
+  "episode_id": "tidy-01",
+  "model": "gpt-6.2-sol",
+  "backend": "smolwam",
+  "arm_backend": "osc",
+  "warmup": 10,
+  "prefetch": false,
+  "interrupt_second": false,
+  "recovery_enabled": false,
+  "turns": [
+    {
+      "request": "帮我整理一下桌面。",
+      "reply": "你想把桌上的哪些物品放到哪里？",
+      "actions_before": 0,
+      "actions_after": 0,
+      "tools": []
+    },
+    {
+      "request": "把奶油奶酪盒和黄油都收进篮子里。",
+      "reply": "机械臂没能确认抓取目标，已停止。奶油奶酪盒和黄油都没放进篮子。",
+      "actions_before": 0,
+      "actions_after": 0,
+      "tools": [
+        {
+          "tool": "observe_scene",
+          "status": "completed",
+          "image_sha256": [
+            "4045792ca8a814d385375440c6394dc955474a5c0ef43fb9fd336be83726f42d"
+          ],
+          "admitted": true,
+          "instruction": "",
+          "evidence": "",
+          "global_step": 0
+        },
+        {
+          "tool": "execute_wam",
+          "status": "failed",
+          "image_sha256": [],
+          "admitted": false,
+          "instruction": "pick up the cream cheese box at the front right of the table beside the milk carton and place it in the white-lined wicker basket on the left",
+          "evidence": "当前实拍中，蓝白奶油奶酪盒在牛奶盒右前方，黄油在桌面前部偏左，白衬编织篮在桌面左侧且开口可见。",
+          "error": "无法将指令对应到一个可核实的单物体入篮目标，已停止。"
+        }
+      ]
+    }
+  ],
+  "executions": []
+}
