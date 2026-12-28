@@ -21,7 +21,7 @@
 | 酒瓶已归架 | 只放碗 | 初态 00 放碗失败，初态 01 成功 |
 | 两件都已就位 | 观察后结束 | 0 次运动调用，步号停在 321 |
 
-最后一行最能说明规划层做了什么。录像结束后，新开一个对话，给它同一句话和当时的画面。规划器[看图后直接结束](docs/evidence/goal-pair/repeat/plan.json)，没有再次启动策略。反过来，选对目标也可能抓放失败。[逐次结果与失败记录](docs/evidence/goal-pair/cases.json)
+最后一行最能说明规划层做了什么。录像结束后，新开一个对话，给它同一句话和当时的画面。规划器[看图后直接结束](docs/evidence/goal-pair/repeat/plan.json)，没有再次启动策略。反过来，选对目标也可能抓放失败。[逐次结果与失败记录](docs/evidence/goal-pair/cases.json) · [把整句英文直接交给策略的对照](docs/evidence/goal-pair/#直接让策略听整句会怎样)
 
 ## 从指令到控制
 

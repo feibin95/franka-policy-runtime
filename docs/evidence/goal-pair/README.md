@@ -46,6 +46,19 @@ SmolWAM 运行在同步 B 路径，FP32，每块预测 16 个七维动作。两�
 
 这是少量现场对照，不能据此推算成功率。
 
+## 直接让策略听整句会怎样
+
+主回合由 RPent 中的 GPT-6.2 Sol 看图，先后两次调用同一份 SmolWAM 权重。为检验整句能否直接驱动模型，另开两个回合，去掉规划器、单件停止和空爪退让。每次只给 SmolWAM 一条指令，仍然每 16 步基于新观测推理。动作预算等于两次单件预算之和，共 560 步。
+
+| 输入 | 实测 | 两件同时放好 |
+| --- | --- | --- |
+| 完整英文，保留“已就位的不用动” | 35 个动作块，夹爪始终收到打开指令，没接触碗或酒瓶 | 否 |
+| 两条单件指令用 and 连接 | 第 46 步接触碗，碗未满足放盘条件，夹爪没接触酒瓶 | 否 |
+
+[两次直测记录](direct.json)包含有效文本、首帧摘要、模型指纹和物理判据。两次的初态、双相机、机械臂状态及权重与主回合一致。每条指令在整个回合内保持不变，有效 token 分别为 28 和 16，均未超过 32 个的上限。
+
+这里只验证了一个初态和两种英文表达。另有一次拆解后省略空爪退让的实验也失败了，无法把主回合的成功单独归因于语言拆解。
+
 ## 复现
 
 在仓库根目录用 Python 3.12 核对已发布的主回合。可选加 `--ffprobe` 实际解码核对帧数和帧率。
@@ -76,3 +89,13 @@ scripts/phase06/mac.sh --goal-pair --output "$out-no-retreat"
 ```
 
 [规划工具](../../../scripts/goal_pair/planner.py) · [回合入口](../../../scripts/goal_pair/run.py) · [状态判定与交接](../../../scripts/goal_pair/scene.py) · [离线核验](../../../scripts/goal_pair/verify.py)
+
+直接对照可用以下命令。两次都保留环境的联合判据，省去 RPent、换指令和自动退让。
+
+```bash
+out="artifacts/goal-pair/direct-$(date +%s)"
+scripts/phase06/mac.sh --goal-pair --direct 'Tidy the table. Put the bowl on the plate and the wine bottle back on the rack. Leave anything already in place alone.' --output "$out"
+scripts/phase06/mac.sh --goal-pair --direct 'put the bowl on the plate and put the wine bottle on the rack' --output "$out-short"
+python3 -B -m scripts.goal_pair.verify "$out" --ffprobe
+python3 -B -m scripts.goal_pair.verify "$out-short" --ffprobe
+```

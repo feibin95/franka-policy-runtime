@@ -92,7 +92,11 @@ def decide(pair, folder, request):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--request", default=REQUEST)
+    language = parser.add_mutually_exclusive_group()
+    language.add_argument("--request", default=REQUEST)
+    language.add_argument(
+        "--direct", metavar="ENGLISH", help="Send one unchanged instruction to SmolWAM, without RPent"
+    )
     parser.add_argument("--index", type=int, default=0)
     parser.add_argument(
         "--observe-pose",
@@ -103,6 +107,10 @@ def main():
     parser.add_argument("--preset", choices=TASKS, help="Use SmolWAM to place one object before the request")
     parser.add_argument("--repeat", action="store_true", help="Ask again after both are placed, with no reset")
     args = parser.parse_args()
+    if args.direct is not None and (
+        not args.direct.strip() or args.scripted_first or args.preset or args.repeat or args.observe_pose
+    ):
+        parser.error("--direct requires a nonempty instruction and no planner, preset or handoff options")
     if args.scripted_first and (args.preset or args.repeat):
         parser.error("Scripted control is separate from RPent runs")
     root = args.output.resolve()
@@ -120,7 +128,9 @@ def main():
         stack.enter_context(patch.object(pair.domain, "_check_success", pair.complete))
         pair.save_view(root / "initial.png")
         pair.save()
-        if args.scripted_first:
+        if args.direct is not None:
+            pair.execute("pair", "direct", instruction=args.direct)
+        elif args.scripted_first:
             for name in sorted(TASKS, key=lambda k: k != args.scripted_first):
                 if not pair.execute(name, "scripted")["can_continue"]:
                     break

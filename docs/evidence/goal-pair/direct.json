@@ -1,0 +1,222 @@
+[
+  {
+    "episode_id": "whole-01",
+    "initial_state_id": 0,
+    "seed": 42,
+    "settled": "74be560aebbc35707b11d12c01717205af238ef5fe3dd9d3f80e90abfe7e8eeb",
+    "observations": {
+      "observation.images.image": [
+        [
+          256,
+          256,
+          3
+        ],
+        "uint8",
+        0.0,
+        242.0,
+        "bf625a5cfc3ab8461664ffa068d19d18dfea421a1ef85cc22c0a16b1859d2b4f"
+      ],
+      "observation.images.image2": [
+        [
+          256,
+          256,
+          3
+        ],
+        "uint8",
+        0.0,
+        243.0,
+        "d7160948e374b620426103b029b6701294b6c8c6bb0ee2b54460183a55e2010a"
+      ],
+      "observation.state": [
+        [
+          8
+        ],
+        "float32",
+        -0.20711550116539001,
+        3.140920400619507,
+        "032741bda0249792e48e30005bbb405f01a6805759c28a0dc808dcb08eb7c120"
+      ],
+      "wam.proprio": [
+        [
+          9
+        ],
+        "float64",
+        -0.2071155026637334,
+        1.1786410954640465,
+        "1d77cf83ad3fde36225c5662a0715dc86f2276b3b6dcf0a6a64eeefdb9b8ceda"
+      ]
+    },
+    "model": {
+      "backend": "smolwam",
+      "device": "mps",
+      "reused_model": false,
+      "revision": "c269c6e3a9c113b2b04187daf977c09486e2eadc",
+      "code": "dde1e5bfe35c439499343c6d70e9cd32c96d0b36",
+      "load_s": 4.532749999954831,
+      "model_sha256": "dd1f0341e2718fc8eaf616401c83b1a376d0780d34d31a825d8053180c25772a",
+      "config_sha256": "b3916f24e4597611dd5ca99f46d0d9f3cd40a51919840d3cef92538bd7a54d99",
+      "chunk_size": 16,
+      "horizon": 16,
+      "proprio_dim": 9,
+      "input_size": 256,
+      "dtype": "torch.float32"
+    },
+    "control_hz": 20,
+    "budget": 560,
+    "text": {
+      "step": 0,
+      "text": "Tidy the table. Put the bowl on the plate and the wine bottle back on the rack. Leave anything already in place alone.",
+      "tokens": 28,
+      "source": "bert",
+      "text_reused": false,
+      "embedding_sha256": "605dedbd6d2279e3fece921e6a4fceb9a9ea81b5e1f40c943b0970ce5e29d58a"
+    },
+    "unchanged_blocks": 35,
+    "total_blocks": 35,
+    "command_count": 560,
+    "positive_gripper_commands": 0,
+    "physical_observations": {
+      "bowl": {
+        "first_gripper_contact": null,
+        "last_gripper_contact": null,
+        "steps_on_target": 0,
+        "max_streak": 0
+      },
+      "wine_bottle": {
+        "first_gripper_contact": null,
+        "last_gripper_contact": null,
+        "steps_on_target": 0,
+        "max_streak": 0
+      }
+    },
+    "final": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3413928886066998e-14,
+        "angular": 1.5632725291537473e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510318398985e-14,
+        "angular": 9.882855791611055e-16,
+        "streak": 0
+      }
+    },
+    "status": "exhausted",
+    "pair_success": false,
+    "video_sha256": "8d92124f27bc4a92f38d29ed2fae42c55983472725c08d7415fb943a45f12a98"
+  },
+  {
+    "episode_id": "whole-short-01",
+    "initial_state_id": 0,
+    "seed": 42,
+    "settled": "74be560aebbc35707b11d12c01717205af238ef5fe3dd9d3f80e90abfe7e8eeb",
+    "observations": {
+      "observation.images.image": [
+        [
+          256,
+          256,
+          3
+        ],
+        "uint8",
+        0.0,
+        242.0,
+        "bf625a5cfc3ab8461664ffa068d19d18dfea421a1ef85cc22c0a16b1859d2b4f"
+      ],
+      "observation.images.image2": [
+        [
+          256,
+          256,
+          3
+        ],
+        "uint8",
+        0.0,
+        243.0,
+        "d7160948e374b620426103b029b6701294b6c8c6bb0ee2b54460183a55e2010a"
+      ],
+      "observation.state": [
+        [
+          8
+        ],
+        "float32",
+        -0.20711550116539001,
+        3.140920400619507,
+        "032741bda0249792e48e30005bbb405f01a6805759c28a0dc808dcb08eb7c120"
+      ],
+      "wam.proprio": [
+        [
+          9
+        ],
+        "float64",
+        -0.2071155026637334,
+        1.1786410954640465,
+        "1d77cf83ad3fde36225c5662a0715dc86f2276b3b6dcf0a6a64eeefdb9b8ceda"
+      ]
+    },
+    "model": {
+      "backend": "smolwam",
+      "device": "mps",
+      "reused_model": false,
+      "revision": "c269c6e3a9c113b2b04187daf977c09486e2eadc",
+      "code": "dde1e5bfe35c439499343c6d70e9cd32c96d0b36",
+      "load_s": 3.4506900839623995,
+      "model_sha256": "dd1f0341e2718fc8eaf616401c83b1a376d0780d34d31a825d8053180c25772a",
+      "config_sha256": "b3916f24e4597611dd5ca99f46d0d9f3cd40a51919840d3cef92538bd7a54d99",
+      "chunk_size": 16,
+      "horizon": 16,
+      "proprio_dim": 9,
+      "input_size": 256,
+      "dtype": "torch.float32"
+    },
+    "control_hz": 20,
+    "budget": 560,
+    "text": {
+      "step": 0,
+      "text": "put the bowl on the plate and put the wine bottle on the rack",
+      "tokens": 16,
+      "source": "bert",
+      "text_reused": false,
+      "embedding_sha256": "ef9a6ff41545f075bd84d99ee28c509cdcfc470c07a42dfa8ff835304d304cb5"
+    },
+    "unchanged_blocks": 35,
+    "total_blocks": 35,
+    "command_count": 560,
+    "positive_gripper_commands": 151,
+    "physical_observations": {
+      "bowl": {
+        "first_gripper_contact": 46,
+        "last_gripper_contact": 350,
+        "steps_on_target": 0,
+        "max_streak": 0
+      },
+      "wine_bottle": {
+        "first_gripper_contact": null,
+        "last_gripper_contact": null,
+        "steps_on_target": 0,
+        "max_streak": 0
+      }
+    },
+    "final": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 3.417574662322838e-07,
+        "angular": 4.703731818597443e-06,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118508628233266e-14,
+        "angular": 1.0149778993639284e-15,
+        "streak": 0
+      }
+    },
+    "status": "exhausted",
+    "pair_success": false,
+    "video_sha256": "c76f71323c6dd98698a1f9d8e7d66e09884c443bdc5347a8289571cec2ab2488"
+  }
+]

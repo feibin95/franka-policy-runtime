@@ -92,12 +92,12 @@ class Pair:
         self.measure()
         if self.step != self.start_step + step:
             raise RuntimeError("Mismatched policy and physics step counts")
-        return self.target in self.stable
+        return self.complete() if self.target == "pair" else self.target in self.stable
 
     def report(self):
         return dict(target=self.target, predicates=self.goals, stable=self.stable, objects=self.objects)
 
-    def execute(self, name, source):
+    def execute(self, name, source, *, instruction=None):
         if name in self.stable or any(row["target"] == name for row in self.calls):
             raise ValueError("Already placed or attempted")
         if self.calls and not self.calls[-1]["can_continue"]:
@@ -108,8 +108,11 @@ class Pair:
         if before != self.last_hash:
             raise RuntimeError("Scene changed while waiting")
         obs = current_observation(self.env, self.canonical)
-        text = TASKS[name].replace("_", " ")
+        text = instruction if name == "pair" else TASKS[name].replace("_", " ")
         args = params(self.root / f"call-{number}", text, self.root.name)
+        if name == "pair":
+            # One uninterrupted call gets the same total policy budget as the two skills.
+            args.steps *= len(TASKS)
         meta = dict(
             self.meta,
             initial_sim_s=float(self.sim.data.time),
@@ -144,7 +147,7 @@ class Pair:
             or any(b["text"] != text for b in report["language_blocks"])
         ):
             raise RuntimeError("Unverified handoff or instruction mismatch")
-        success = name in self.stable
+        success = self.complete() if name == "pair" else name in self.stable
         row = dict(
             target=name,
             instruction=text,

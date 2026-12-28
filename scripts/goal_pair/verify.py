@@ -102,7 +102,18 @@ def verify(root, ffprobe=False, showcase=False):
         )
         last, cursor = row["after"], row["step"]
         stable = sorted(k for k, o in history[cursor]["objects"].items() if o["streak"] >= STABLE_STEPS)
-        require(stable == row["stable"] and row["success"] == (row["target"] in stable), "Invalid subgoal")
+        if row["source"] == "direct":
+            require(
+                len(rows) == 1
+                and row["target"] == "pair"
+                and not ep.get("clearance")
+                and not (root / "planner").exists(),
+                "Unexpected second instruction or handoff",
+            )
+            reached = len(stable) == len(counts)
+        else:
+            reached = row["target"] in stable
+        require(stable == row["stable"] and row["success"] == reached, "Invalid subgoal")
         lift = ep.get("clearance")
         if index == 1 and lift:
             require(
