@@ -1,0 +1,11 @@
+{
+  "target": "wine_bottle",
+  "success": true,
+  "stable": [
+    "bowl",
+    "wine_bottle"
+  ],
+  "can_continue": false,
+  "step": 321,
+  "reason": "target_reached"
+}

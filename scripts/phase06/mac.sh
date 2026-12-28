@@ -26,6 +26,14 @@ if [[ "${1:-}" == "--inference-only" ]]; then
     shift
     exec "$python" -u scripts/phase06/bench_inference.py "$@"
 fi
+if [[ "${1:-}" == "--goal-pair" ]]; then
+    shift
+    if [[ "${1:-}" == "--baseline" ]]; then
+        shift
+        exec "$python" -B -u -m scripts.goal_pair.baseline "$@"
+    fi
+    exec "$python" -B -u -m scripts.goal_pair.run "$@"
+fi
 if [[ "${1:-}" == "--tabletop" ]]; then
     shift
     exec "$python" -B -u -m scripts.tabletop.run "$@"

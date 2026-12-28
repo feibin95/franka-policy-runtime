@@ -1,0 +1,34 @@
+[
+  {
+    "episode_id": "native-02-bowl",
+    "suite": "libero_goal",
+    "task_id": 8,
+    "task": "put the bowl on the plate",
+    "initial_state_id": 0,
+    "initial_sha256": "66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd",
+    "seed": 42,
+    "backend": "smolwam",
+    "revision": "c269c6e3a9c113b2b04187daf977c09486e2eadc",
+    "steps": 77,
+    "success": true,
+    "status": "success",
+    "terminated": true,
+    "truncated": false
+  },
+  {
+    "episode_id": "native-02-wine_bottle",
+    "suite": "libero_goal",
+    "task_id": 9,
+    "task": "put the wine bottle on the rack",
+    "initial_state_id": 0,
+    "initial_sha256": "c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654",
+    "seed": 42,
+    "backend": "smolwam",
+    "revision": "c269c6e3a9c113b2b04187daf977c09486e2eadc",
+    "steps": 142,
+    "success": true,
+    "status": "success",
+    "terminated": true,
+    "truncated": false
+  }
+]

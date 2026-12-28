@@ -1,0 +1,125 @@
+{
+  "episode_id": "main-02",
+  "suite": "libero_goal",
+  "base": "put_the_bowl_on_the_plate",
+  "predicates": {
+    "bowl": [
+      "on",
+      "akita_black_bowl_1",
+      "plate_1"
+    ],
+    "wine_bottle": [
+      "on",
+      "wine_bottle_1",
+      "wine_rack_1_top_region"
+    ]
+  },
+  "initial_state_id": 0,
+  "seed": 42,
+  "init": "66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd",
+  "settled": "74be560aebbc35707b11d12c01717205af238ef5fe3dd9d3f80e90abfe7e8eeb",
+  "warmup": 10,
+  "model": {
+    "backend": "smolwam",
+    "device": "mps",
+    "reused_model": false,
+    "revision": "c269c6e3a9c113b2b04187daf977c09486e2eadc",
+    "code": "dde1e5bfe35c439499343c6d70e9cd32c96d0b36",
+    "load_s": 2.316476042033173,
+    "model_sha256": "dd1f0341e2718fc8eaf616401c83b1a376d0780d34d31a825d8053180c25772a",
+    "config_sha256": "b3916f24e4597611dd5ca99f46d0d9f3cd40a51919840d3cef92538bd7a54d99",
+    "chunk_size": 16,
+    "horizon": 16,
+    "proprio_dim": 9,
+    "input_size": 256,
+    "dtype": "torch.float32"
+  },
+  "mode": "B",
+  "fps": 20,
+  "calls": [
+    {
+      "target": "bowl",
+      "instruction": "put the bowl on the plate",
+      "source": "rpent",
+      "start": 0,
+      "step": 89,
+      "success": true,
+      "stable": [
+        "bowl"
+      ],
+      "reason": "target_reached",
+      "can_continue": true,
+      "pair_success": false,
+      "epoch": 1,
+      "executed": 89,
+      "before": "74be560aebbc35707b11d12c01717205af238ef5fe3dd9d3f80e90abfe7e8eeb",
+      "after": "b8b8ca0257c25164df4569ad031ee080a8d4250d22f60a0fa3867eab11e2ddef",
+      "blocks": 6,
+      "queue_after": 0,
+      "pending_after": 0
+    },
+    {
+      "target": "wine_bottle",
+      "instruction": "put the wine bottle on the rack",
+      "source": "rpent",
+      "start": 163,
+      "step": 321,
+      "success": true,
+      "stable": [
+        "bowl",
+        "wine_bottle"
+      ],
+      "reason": "target_reached",
+      "can_continue": false,
+      "pair_success": true,
+      "epoch": 2,
+      "executed": 158,
+      "before": "e9ac5d808e27cb64ca6e0880c2d173bab3b8b7299590c2049a252dcf1d47b971",
+      "after": "278416b64a4dcdeff8c5331f41024b71cde374c0c67418b2604e85bb48d21b67",
+      "blocks": 10,
+      "queue_after": 0,
+      "pending_after": 0
+    }
+  ],
+  "clearance": {
+    "start": 89,
+    "before": "b8b8ca0257c25164df4569ad031ee080a8d4250d22f60a0fa3867eab11e2ddef",
+    "start_xyz": [
+      0.058474514120433786,
+      0.026130778921068264,
+      0.9592021394134125
+    ],
+    "command": "open_gripper_observe",
+    "steps": 74,
+    "step": 163,
+    "end_xyz": [
+      -0.19743485449350356,
+      -0.00015893080812710974,
+      1.178584685428834
+    ],
+    "after": "e9ac5d808e27cb64ca6e0880c2d173bab3b8b7299590c2049a252dcf1d47b971"
+  },
+  "sim_seconds": 16.050000000001706,
+  "steps": 321,
+  "stable": [
+    "bowl",
+    "wine_bottle"
+  ],
+  "pair_success": true,
+  "final": {
+    "bowl": {
+      "on": true,
+      "contact": false,
+      "linear": 1.389696345573469e-07,
+      "angular": 1.6659154113723558e-06,
+      "streak": 237
+    },
+    "wine_bottle": {
+      "on": true,
+      "contact": false,
+      "linear": 2.768296089974988e-07,
+      "angular": 3.755750117983046e-07,
+      "streak": 5
+    }
+  }
+}

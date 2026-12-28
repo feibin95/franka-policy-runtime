@@ -1,0 +1,6442 @@
+[
+  {
+    "step": 0,
+    "sim_s": 0.5000000000000003,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 7.051444132265136e-06,
+        "angular": 2.5831186138287e-07,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 6.668401527067627e-06,
+        "angular": 2.0304563350659232e-07,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 1,
+    "sim_s": 0.5500000000000004,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 1.924374099015614e-06,
+        "angular": 7.999598647211944e-08,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 1.8143862674611565e-06,
+        "angular": 6.02518511189315e-08,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 2,
+    "sim_s": 0.6000000000000004,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 5.251713551480507e-07,
+        "angular": 2.4368652973308893e-08,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 4.936726879861771e-07,
+        "angular": 1.7696401889635247e-08,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 3,
+    "sim_s": 0.6500000000000005,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 1.4332186653834604e-07,
+        "angular": 7.325756310090329e-09,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 1.3432251148402184e-07,
+        "angular": 5.154220717746285e-09,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 4,
+    "sim_s": 0.7000000000000005,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 3.911323236884452e-08,
+        "angular": 2.178615958035841e-09,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 3.654757914060251e-08,
+        "angular": 1.4907720958443857e-09,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 5,
+    "sim_s": 0.7500000000000006,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 1.067418831129322e-08,
+        "angular": 6.421236446822259e-10,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 9.944162278970223e-09,
+        "angular": 4.2864254669250526e-10,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 6,
+    "sim_s": 0.8000000000000006,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.9130316717241153e-09,
+        "angular": 1.8783253691338168e-10,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.7056902098697793e-09,
+        "angular": 1.226258944078145e-10,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 7,
+    "sim_s": 0.8500000000000006,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 7.949839238946585e-10,
+        "angular": 5.460023802285531e-11,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 7.361864982511833e-10,
+        "angular": 3.492742668978016e-11,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 8,
+    "sim_s": 0.9000000000000007,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.1695509193946323e-10,
+        "angular": 1.5784503679135863e-11,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.003122041709356e-10,
+        "angular": 9.910401592011478e-12,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 9,
+    "sim_s": 0.9500000000000007,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 5.921201172873265e-11,
+        "angular": 4.526079607523254e-12,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 5.4500181773752856e-11,
+        "angular": 2.802505620696031e-12,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 10,
+    "sim_s": 1.0000000000000007,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 1.616077826519301e-11,
+        "angular": 1.3054769244037959e-12,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 1.4826419401547694e-11,
+        "angular": 7.901740994866322e-13,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 11,
+    "sim_s": 1.0500000000000007,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 4.412254242860516e-12,
+        "angular": 3.760816628815342e-13,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 4.033653245982429e-12,
+        "angular": 2.2219471251186927e-13,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 12,
+    "sim_s": 1.1000000000000008,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 1.2060061807220603e-12,
+        "angular": 9.102808387056533e-14,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 1.0984428568765176e-12,
+        "angular": 6.229564136921382e-14,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 13,
+    "sim_s": 1.1500000000000008,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 3.265744210642398e-13,
+        "angular": 2.7443506012946303e-14,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.9635891623767006e-13,
+        "angular": 1.7479845192047523e-14,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 14,
+    "sim_s": 1.2000000000000008,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 8.820491824766345e-14,
+        "angular": 1.0394696675961261e-14,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 7.866253460308399e-14,
+        "angular": 4.84499993988694e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 15,
+    "sim_s": 1.2500000000000009,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.396496963763389e-14,
+        "angular": 5.469118614249852e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3374791457908803e-14,
+        "angular": 1.3308521174620336e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 16,
+    "sim_s": 1.300000000000001,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3410031714068248e-14,
+        "angular": 2.8459649353148183e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3136704500683816e-14,
+        "angular": 9.919760627942056e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 17,
+    "sim_s": 1.350000000000001,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3410887166321533e-14,
+        "angular": 2.3115484463303348e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312942594026999e-14,
+        "angular": 9.972597514240957e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 18,
+    "sim_s": 1.400000000000001,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3404626586272085e-14,
+        "angular": 5.874895293084404e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3125776075069526e-14,
+        "angular": 9.789125471095688e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 19,
+    "sim_s": 1.450000000000001,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3401606605468937e-14,
+        "angular": 8.236108062667419e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3111330282098316e-14,
+        "angular": 1.0238834661134063e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 20,
+    "sim_s": 1.500000000000001,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3406045058590902e-14,
+        "angular": 7.255519374154916e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312213217291953e-14,
+        "angular": 1.0059035959297958e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 21,
+    "sim_s": 1.5500000000000012,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.340856483133399e-14,
+        "angular": 7.352745965312623e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122126603864443e-14,
+        "angular": 1.0086925588902527e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 22,
+    "sim_s": 1.6000000000000012,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3406303046073536e-14,
+        "angular": 8.029630829366433e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851832987426e-14,
+        "angular": 9.863734620544011e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 23,
+    "sim_s": 1.6500000000000012,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3406480621188227e-14,
+        "angular": 8.987346556659708e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490708168146e-14,
+        "angular": 9.81880757241046e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 24,
+    "sim_s": 1.7000000000000013,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3404376709313066e-14,
+        "angular": 1.0444335021503954e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122121739462338e-14,
+        "angular": 1.0347674981108396e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 25,
+    "sim_s": 1.7500000000000013,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.340487034259746e-14,
+        "angular": 1.2374818713352274e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122124930135833e-14,
+        "angular": 9.871391362236702e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 26,
+    "sim_s": 1.8000000000000014,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3413894770255805e-14,
+        "angular": 1.4942432621549802e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118508832729085e-14,
+        "angular": 1.0283839366568164e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 27,
+    "sim_s": 1.8500000000000014,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.339918725743198e-14,
+        "angular": 9.385738969388502e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114908107488236e-14,
+        "angular": 9.935751910654874e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 28,
+    "sim_s": 1.9000000000000015,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3404028807184475e-14,
+        "angular": 8.403383168665061e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511503189778e-14,
+        "angular": 1.0140434388597962e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 29,
+    "sim_s": 1.9500000000000015,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3396515790688112e-14,
+        "angular": 8.295627457670649e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118509127361344e-14,
+        "angular": 9.500242318841247e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 30,
+    "sim_s": 2.0000000000000013,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.340163031297072e-14,
+        "angular": 8.683536893040128e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114907682905336e-14,
+        "angular": 1.0119033496663364e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 31,
+    "sim_s": 2.049999999999996,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.340415092330552e-14,
+        "angular": 8.619547008911006e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311850982569532e-14,
+        "angular": 9.698565167521391e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 32,
+    "sim_s": 2.0999999999999903,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3406270668259886e-14,
+        "angular": 8.96651609978595e-16,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118516371071902e-14,
+        "angular": 9.704704998705604e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 33,
+    "sim_s": 2.149999999999985,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.340892741980989e-14,
+        "angular": 1.0258781400638989e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114909733957157e-14,
+        "angular": 9.926147654406694e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 34,
+    "sim_s": 2.1999999999999793,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.340903809179406e-14,
+        "angular": 1.042409738546835e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114905528316556e-14,
+        "angular": 9.822068810866725e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 35,
+    "sim_s": 2.249999999999974,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3416433922839916e-14,
+        "angular": 1.0216806461255603e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851362584056e-14,
+        "angular": 9.870693279435998e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 36,
+    "sim_s": 2.2999999999999683,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3410909767563862e-14,
+        "angular": 1.09152111256523e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122115183701232e-14,
+        "angular": 9.93536531596317e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 37,
+    "sim_s": 2.349999999999963,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3414021513402794e-14,
+        "angular": 1.5387448115782935e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118514689340355e-14,
+        "angular": 1.0454377355484474e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 38,
+    "sim_s": 2.3999999999999573,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.340645538938885e-14,
+        "angular": 1.5308926028548614e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122118157493465e-14,
+        "angular": 9.823478579781904e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 39,
+    "sim_s": 2.4499999999999518,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.018819429421855625,
+        "angular": 0.4726287598931425,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511728137627e-14,
+        "angular": 9.881745698275913e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 40,
+    "sim_s": 2.4999999999999463,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.0005612268157888933,
+        "angular": 0.08072347907565819,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851116501106e-14,
+        "angular": 9.964237594825244e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 41,
+    "sim_s": 2.5499999999999408,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.0034219175547998007,
+        "angular": 0.03138625930507154,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114906225097552e-14,
+        "angular": 1.0160248535952115e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 42,
+    "sim_s": 2.5999999999999353,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.00575222754716197,
+        "angular": 0.06944832120912524,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851249905653e-14,
+        "angular": 1.0049721833170596e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 43,
+    "sim_s": 2.6499999999999297,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.006923634616787444,
+        "angular": 0.050643014653124215,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512344809666e-14,
+        "angular": 1.0123713024489138e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 44,
+    "sim_s": 2.6999999999999242,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.004388888172967396,
+        "angular": 0.3006302252861002,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.31185111333332e-14,
+        "angular": 1.0106208027420634e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 45,
+    "sim_s": 2.7499999999999187,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.03806792043153025,
+        "angular": 0.3153011725463728,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851494608414e-14,
+        "angular": 1.046227576824912e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 46,
+    "sim_s": 2.7999999999999132,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06292602495635881,
+        "angular": 0.16439450327503505,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510826648993e-14,
+        "angular": 9.54766781460297e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 47,
+    "sim_s": 2.8499999999999077,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.09178049347422794,
+        "angular": 0.1360873489239754,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512166995375e-14,
+        "angular": 1.0143328511044801e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 48,
+    "sim_s": 2.899999999999902,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.09866519424918561,
+        "angular": 0.16615914542644117,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114906389280193e-14,
+        "angular": 9.768172104273775e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 49,
+    "sim_s": 2.9499999999998967,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.1296378595384937,
+        "angular": 0.14021267002027285,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510657604848e-14,
+        "angular": 9.910160769689797e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 50,
+    "sim_s": 2.999999999999891,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.16347342399747392,
+        "angular": 0.15440723225083813,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311850742937454e-14,
+        "angular": 1.034429528958967e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 51,
+    "sim_s": 3.0499999999998857,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.19154644336272403,
+        "angular": 0.1302322138227855,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122118602788737e-14,
+        "angular": 9.938352473439864e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 52,
+    "sim_s": 3.09999999999988,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.21592356628731088,
+        "angular": 0.09197141602219357,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512290390472e-14,
+        "angular": 1.0086931256692347e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 53,
+    "sim_s": 3.1499999999998747,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2322327440442839,
+        "angular": 0.0949298183181825,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490590101221e-14,
+        "angular": 1.000504577177412e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 54,
+    "sim_s": 3.199999999999869,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.23951357167709383,
+        "angular": 0.11048634649004213,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118514534025006e-14,
+        "angular": 1.0009655543446629e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 55,
+    "sim_s": 3.2499999999998637,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2570655986816308,
+        "angular": 0.07418106970847199,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114907165130226e-14,
+        "angular": 1.019641722798624e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 56,
+    "sim_s": 3.299999999999858,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.262912332244909,
+        "angular": 0.04943680311377764,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118513478020927e-14,
+        "angular": 9.86093333536739e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 57,
+    "sim_s": 3.3499999999998527,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2573254668869221,
+        "angular": 0.0379364366086517,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118506796423495e-14,
+        "angular": 1.0282713288967025e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 58,
+    "sim_s": 3.399999999999847,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.25253893648381515,
+        "angular": 0.01219194566047025,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114906712316465e-14,
+        "angular": 1.0090086355581523e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 59,
+    "sim_s": 3.4499999999998416,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2433185937930836,
+        "angular": 0.019001123439583503,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511157246203e-14,
+        "angular": 1.0109347744410784e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 60,
+    "sim_s": 3.499999999999836,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.22931276486201763,
+        "angular": 0.017739282984128794,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118509495747078e-14,
+        "angular": 1.0019868704144438e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 61,
+    "sim_s": 3.5499999999998306,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.22560243518731143,
+        "angular": 0.029232060586737718,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511535302308e-14,
+        "angular": 1.0034656115296428e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 62,
+    "sim_s": 3.599999999999825,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2177905910278739,
+        "angular": 0.04520009422961472,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118515225390153e-14,
+        "angular": 1.0183464061829442e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 63,
+    "sim_s": 3.6499999999998196,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.21626406193951922,
+        "angular": 0.04552945018590599,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122115611638303e-14,
+        "angular": 9.956103987288816e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 64,
+    "sim_s": 3.699999999999814,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.21385640005897116,
+        "angular": 0.03340611391252519,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114905175432078e-14,
+        "angular": 9.860766309738066e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 65,
+    "sim_s": 3.7499999999998086,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.21597533938039146,
+        "angular": 0.04327400495106392,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512500657784e-14,
+        "angular": 1.0123887586178783e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 66,
+    "sim_s": 3.799999999999803,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.21769209125320854,
+        "angular": 0.033186471409623,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118509586863996e-14,
+        "angular": 9.795528023736462e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 67,
+    "sim_s": 3.8499999999997976,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.21825457426567726,
+        "angular": 0.04686638832993764,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118513431915636e-14,
+        "angular": 9.571881470218462e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 68,
+    "sim_s": 3.899999999999792,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.20403497351812744,
+        "angular": 0.09935601762349038,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510660133905e-14,
+        "angular": 1.0059320725587545e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 69,
+    "sim_s": 3.9499999999997866,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.20032661943330649,
+        "angular": 0.14269773542476477,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312572382435949e-14,
+        "angular": 9.970276705636401e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 70,
+    "sim_s": 3.999999999999781,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.19307496318490194,
+        "angular": 0.1786509932734808,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122118599036274e-14,
+        "angular": 9.786615939654296e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 71,
+    "sim_s": 4.049999999999776,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.1903073113536505,
+        "angular": 0.16311427793313532,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122113732962778e-14,
+        "angular": 9.87000863709294e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 72,
+    "sim_s": 4.0999999999997705,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.1863410390081547,
+        "angular": 0.14985374924720737,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851239545766e-14,
+        "angular": 9.740374043414165e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 73,
+    "sim_s": 4.149999999999765,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.1876037606442581,
+        "angular": 0.15474994805466696,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851324684662e-14,
+        "angular": 1.003998840999893e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 74,
+    "sim_s": 4.1999999999997595,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.18478568595810776,
+        "angular": 0.179429624848048,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512833334955e-14,
+        "angular": 1.018330359663873e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 75,
+    "sim_s": 4.249999999999754,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.18413863291946633,
+        "angular": 0.15391810020714267,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512355184692e-14,
+        "angular": 9.708606579281594e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 76,
+    "sim_s": 4.2999999999997485,
+    "objects": {
+      "bowl": {
+        "on": false,
+        "contact": true,
+        "linear": 0.18017721626049235,
+        "angular": 0.16314906178119454,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114909215949823e-14,
+        "angular": 9.817972262443514e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 77,
+    "sim_s": 4.349999999999743,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": true,
+        "linear": 0.054866936152206405,
+        "angular": 0.5185430886985677,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511053819303e-14,
+        "angular": 1.0133350672889711e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 78,
+    "sim_s": 4.3999999999997375,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": true,
+        "linear": 0.011043952249340894,
+        "angular": 0.3737750488940448,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122116600272975e-14,
+        "angular": 9.981090149355376e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 79,
+    "sim_s": 4.449999999999732,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": true,
+        "linear": 0.0020862024729183266,
+        "angular": 0.1621480019168062,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511062965275e-14,
+        "angular": 1.0098225242545726e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 80,
+    "sim_s": 4.499999999999726,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": true,
+        "linear": 0.009000137350967356,
+        "angular": 0.07016902412151668,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118513372297278e-14,
+        "angular": 1.0024611727839668e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 81,
+    "sim_s": 4.549999999999721,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": true,
+        "linear": 0.022501178980478626,
+        "angular": 0.043832439464351614,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511559278486e-14,
+        "angular": 9.806172177468116e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 82,
+    "sim_s": 4.599999999999715,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": true,
+        "linear": 0.018743027593112433,
+        "angular": 0.023138430528893132,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118509136572756e-14,
+        "angular": 1.004115201699525e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 83,
+    "sim_s": 4.64999999999971,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 0.04871234243093235,
+        "angular": 1.849476440716155,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114909647808368e-14,
+        "angular": 9.765153017979755e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 84,
+    "sim_s": 4.699999999999704,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 0.005791946293632849,
+        "angular": 0.6874496907373995,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851362282145e-14,
+        "angular": 1.0007528336336125e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 85,
+    "sim_s": 4.749999999999699,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 0.0002768976973623448,
+        "angular": 0.003475436702400683,
+        "streak": 1
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118514343611742e-14,
+        "angular": 1.0012012862865473e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 86,
+    "sim_s": 4.799999999999693,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 0.00011612783687848979,
+        "angular": 0.042685045504667875,
+        "streak": 2
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118513691553256e-14,
+        "angular": 1.012557819858324e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 87,
+    "sim_s": 4.849999999999688,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 9.41891853651785e-05,
+        "angular": 0.0499807023964194,
+        "streak": 3
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114904894004133e-14,
+        "angular": 9.891780242011815e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 88,
+    "sim_s": 4.899999999999682,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 9.727486097975653e-05,
+        "angular": 0.056016608206050374,
+        "streak": 4
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122114050550088e-14,
+        "angular": 1.0015396384618003e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 89,
+    "sim_s": 4.949999999999677,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 0.00010675422994360902,
+        "angular": 0.06263552551351159,
+        "streak": 5
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511198097302e-14,
+        "angular": 1.013650027525283e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 90,
+    "sim_s": 4.999999999999671,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.1242067805870946e-06,
+        "angular": 0.00046032023849312386,
+        "streak": 6
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114908292399794e-14,
+        "angular": 9.699541036205327e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 91,
+    "sim_s": 5.049999999999666,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.888694471278065e-07,
+        "angular": 1.216121621624587e-05,
+        "streak": 7
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3125722799678516e-14,
+        "angular": 9.86408979081663e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 92,
+    "sim_s": 5.09999999999966,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.428477819813634e-07,
+        "angular": 1.4128438706478387e-06,
+        "streak": 8
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114903129760926e-14,
+        "angular": 9.908220845153548e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 93,
+    "sim_s": 5.149999999999655,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.39153348832594e-07,
+        "angular": 1.5578371467920283e-06,
+        "streak": 9
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118516279007997e-14,
+        "angular": 1.0264336120208488e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 94,
+    "sim_s": 5.199999999999649,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3895226607601414e-07,
+        "angular": 1.6318639625516547e-06,
+        "streak": 10
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490921930453e-14,
+        "angular": 9.956849967481392e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 95,
+    "sim_s": 5.249999999999644,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3895828437252895e-07,
+        "angular": 1.6562430042886926e-06,
+        "streak": 11
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510804353998e-14,
+        "angular": 1.0691773444293079e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 96,
+    "sim_s": 5.299999999999638,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896467907705316e-07,
+        "angular": 1.6631771718543857e-06,
+        "streak": 12
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114906775364094e-14,
+        "angular": 9.989937403509266e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 97,
+    "sim_s": 5.349999999999633,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896685669044896e-07,
+        "angular": 1.6650838548956514e-06,
+        "streak": 13
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122117172522104e-14,
+        "angular": 1.0049660777686694e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 98,
+    "sim_s": 5.399999999999627,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896750950806891e-07,
+        "angular": 1.6656040313789186e-06,
+        "streak": 14
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312572117680732e-14,
+        "angular": 9.661846736193065e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 99,
+    "sim_s": 5.449999999999622,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389677035137672e-07,
+        "angular": 1.6657459246615585e-06,
+        "streak": 15
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312211566746648e-14,
+        "angular": 1.0029705457121186e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 100,
+    "sim_s": 5.499999999999616,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896776468559487e-07,
+        "angular": 1.6657848647838582e-06,
+        "streak": 16
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490641259853e-14,
+        "angular": 1.02042168830831e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 101,
+    "sim_s": 5.549999999999611,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896778732891962e-07,
+        "angular": 1.6657958952498292e-06,
+        "streak": 17
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114908609408402e-14,
+        "angular": 1.0079453276031355e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 102,
+    "sim_s": 5.599999999999605,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896779989645337e-07,
+        "angular": 1.6657992225133294e-06,
+        "streak": 18
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118513043151092e-14,
+        "angular": 1.0209820529341158e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 103,
+    "sim_s": 5.6499999999996,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896781003728451e-07,
+        "angular": 1.6658004046616195e-06,
+        "streak": 19
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122117173817247e-14,
+        "angular": 9.76801534808405e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 104,
+    "sim_s": 5.699999999999594,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896781572323926e-07,
+        "angular": 1.66580131071039e-06,
+        "streak": 20
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118514272559145e-14,
+        "angular": 9.889002967611792e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 105,
+    "sim_s": 5.749999999999589,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896782442197625e-07,
+        "angular": 1.6658018642593661e-06,
+        "streak": 21
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512498660766e-14,
+        "angular": 1.021914833855148e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 106,
+    "sim_s": 5.799999999999583,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896783293929644e-07,
+        "angular": 1.665802375773763e-06,
+        "streak": 22
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851299893728e-14,
+        "angular": 9.826665081860572e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 107,
+    "sim_s": 5.849999999999578,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896784074723193e-07,
+        "angular": 1.665802922467379e-06,
+        "streak": 23
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851125492938e-14,
+        "angular": 9.663105745815065e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 108,
+    "sim_s": 5.899999999999572,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896784862790736e-07,
+        "angular": 1.665803511316444e-06,
+        "streak": 24
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312211691297695e-14,
+        "angular": 9.792042221466834e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 109,
+    "sim_s": 5.949999999999567,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896785702585697e-07,
+        "angular": 1.6658040040721114e-06,
+        "streak": 25
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512642886637e-14,
+        "angular": 9.820185388215394e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 110,
+    "sim_s": 5.999999999999561,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389678659685815e-07,
+        "angular": 1.6658045184262747e-06,
+        "streak": 26
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510630484807e-14,
+        "angular": 1.0238754776590726e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 111,
+    "sim_s": 6.049999999999556,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896787482460605e-07,
+        "angular": 1.6658049872348638e-06,
+        "streak": 27
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118514358630215e-14,
+        "angular": 1.00062206682182e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 112,
+    "sim_s": 6.09999999999955,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896788341318778e-07,
+        "angular": 1.665805508990926e-06,
+        "streak": 28
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118509597822037e-14,
+        "angular": 1.002622533131456e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 113,
+    "sim_s": 6.149999999999545,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896789351287616e-07,
+        "angular": 1.6658059683881485e-06,
+        "streak": 29
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118513153708556e-14,
+        "angular": 9.885551225933413e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 114,
+    "sim_s": 6.199999999999539,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896790161866788e-07,
+        "angular": 1.6658065133821154e-06,
+        "streak": 30
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3129329337863287e-14,
+        "angular": 9.763844473181657e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 115,
+    "sim_s": 6.249999999999534,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389679101833932e-07,
+        "angular": 1.6658071178466887e-06,
+        "streak": 31
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114906107061538e-14,
+        "angular": 1.0160732519627705e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 116,
+    "sim_s": 6.299999999999528,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896791799186443e-07,
+        "angular": 1.6658075990249965e-06,
+        "streak": 32
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114906142705924e-14,
+        "angular": 9.962121926253073e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 117,
+    "sim_s": 6.349999999999523,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896792622598e-07,
+        "angular": 1.665808159534419e-06,
+        "streak": 33
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122114584389403e-14,
+        "angular": 9.908396437447355e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 118,
+    "sim_s": 6.399999999999517,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896793453680809e-07,
+        "angular": 1.6658086551835653e-06,
+        "streak": 34
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510401256466e-14,
+        "angular": 1.0316601079397658e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 119,
+    "sim_s": 6.449999999999512,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389679430107972e-07,
+        "angular": 1.665809192360489e-06,
+        "streak": 35
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114905586850104e-14,
+        "angular": 1.0034180477424838e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 120,
+    "sim_s": 6.499999999999506,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896794987914942e-07,
+        "angular": 1.6658097919630329e-06,
+        "streak": 36
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511846349365e-14,
+        "angular": 9.944253076617848e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 121,
+    "sim_s": 6.549999999999501,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896795797759284e-07,
+        "angular": 1.6658103450054205e-06,
+        "streak": 37
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312211947647906e-14,
+        "angular": 9.920001155972256e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 122,
+    "sim_s": 6.599999999999495,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389679675351758e-07,
+        "angular": 1.6658107732881024e-06,
+        "streak": 38
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851323460757e-14,
+        "angular": 1.0014650259650017e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 123,
+    "sim_s": 6.64999999999949,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896797601413023e-07,
+        "angular": 1.665811301719827e-06,
+        "streak": 39
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851454563129e-14,
+        "angular": 1.0139204026088037e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 124,
+    "sim_s": 6.699999999999484,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896798323542243e-07,
+        "angular": 1.6658118600072453e-06,
+        "streak": 40
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510900143352e-14,
+        "angular": 1.043975215756e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 125,
+    "sim_s": 6.749999999999479,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389679917468808e-07,
+        "angular": 1.6658123752439987e-06,
+        "streak": 41
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122118068430018e-14,
+        "angular": 1.0117903236085657e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 126,
+    "sim_s": 6.799999999999473,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896799945602083e-07,
+        "angular": 1.6658129582402194e-06,
+        "streak": 42
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851335587199e-14,
+        "angular": 9.587935436251126e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 127,
+    "sim_s": 6.849999999999468,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896800883296302e-07,
+        "angular": 1.6658134121846743e-06,
+        "streak": 43
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114907640970607e-14,
+        "angular": 1.022373219275313e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 128,
+    "sim_s": 6.899999999999462,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896801574921288e-07,
+        "angular": 1.665814019004353e-06,
+        "streak": 44
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851328574953e-14,
+        "angular": 9.731506533505328e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 129,
+    "sim_s": 6.949999999999457,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896802399909107e-07,
+        "angular": 1.6658145158874572e-06,
+        "streak": 45
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122116129020834e-14,
+        "angular": 1.009777015657597e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 130,
+    "sim_s": 6.999999999999451,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896803349443194e-07,
+        "angular": 1.6658150617760756e-06,
+        "streak": 46
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512603885408e-14,
+        "angular": 9.894898277972192e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 131,
+    "sim_s": 7.049999999999446,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389680422132776e-07,
+        "angular": 1.6658154885555465e-06,
+        "streak": 47
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851426944025e-14,
+        "angular": 9.723806416237778e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 132,
+    "sim_s": 7.09999999999944,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896805131131288e-07,
+        "angular": 1.6658160123435056e-06,
+        "streak": 48
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851441784073e-14,
+        "angular": 1.0010989473596244e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 133,
+    "sim_s": 7.149999999999435,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389680599887714e-07,
+        "angular": 1.6658165157393777e-06,
+        "streak": 49
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511302328497e-14,
+        "angular": 1.0046026600539168e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 134,
+    "sim_s": 7.199999999999429,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389680688210487e-07,
+        "angular": 1.6658171036081052e-06,
+        "streak": 50
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3111305224645785e-14,
+        "angular": 1.0018184617903532e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 135,
+    "sim_s": 7.249999999999424,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896807749242545e-07,
+        "angular": 1.665817581533831e-06,
+        "streak": 51
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510559815915e-14,
+        "angular": 1.0082408432589225e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 136,
+    "sim_s": 7.299999999999418,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389680856729206e-07,
+        "angular": 1.6658181991114317e-06,
+        "streak": 52
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118508469987876e-14,
+        "angular": 1.0404987645418334e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 137,
+    "sim_s": 7.349999999999413,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896809346773273e-07,
+        "angular": 1.6658187066920967e-06,
+        "streak": 53
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122118474486027e-14,
+        "angular": 1.008027098991483e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 138,
+    "sim_s": 7.399999999999407,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896810155889277e-07,
+        "angular": 1.6658191981826548e-06,
+        "streak": 54
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512765907937e-14,
+        "angular": 9.824254138192021e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 139,
+    "sim_s": 7.4499999999994015,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896811057315014e-07,
+        "angular": 1.6658197400513544e-06,
+        "streak": 55
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122119260637274e-14,
+        "angular": 1.0092053102103103e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 140,
+    "sim_s": 7.499999999999396,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896811849445163e-07,
+        "angular": 1.6658202694677523e-06,
+        "streak": 56
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114910816622007e-14,
+        "angular": 1.00128052010572e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 141,
+    "sim_s": 7.5499999999993905,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896812628161377e-07,
+        "angular": 1.6658207950580929e-06,
+        "streak": 57
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118508328942215e-14,
+        "angular": 9.987902833614777e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 142,
+    "sim_s": 7.599999999999385,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389681346958747e-07,
+        "angular": 1.6658213002713339e-06,
+        "streak": 58
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311491027917382e-14,
+        "angular": 1.0203593250695468e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 143,
+    "sim_s": 7.6499999999993795,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896814264813094e-07,
+        "angular": 1.6658218729602333e-06,
+        "streak": 59
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114904922538427e-14,
+        "angular": 9.825471801187382e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 144,
+    "sim_s": 7.699999999999374,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896814981963788e-07,
+        "angular": 1.6658224376533281e-06,
+        "streak": 60
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490708687244e-14,
+        "angular": 1.0042055131363956e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 145,
+    "sim_s": 7.7499999999993685,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896815982432135e-07,
+        "angular": 1.6658228508876834e-06,
+        "streak": 61
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512194192908e-14,
+        "angular": 1.0126440833365715e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 146,
+    "sim_s": 7.799999999999363,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896816729493473e-07,
+        "angular": 1.6658234321914776e-06,
+        "streak": 62
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114902823131964e-14,
+        "angular": 9.915527456917941e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 147,
+    "sim_s": 7.8499999999993575,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896817621001682e-07,
+        "angular": 1.6658239217544235e-06,
+        "streak": 63
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490801139861e-14,
+        "angular": 1.0261680672670833e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 148,
+    "sim_s": 7.899999999999352,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896818422303511e-07,
+        "angular": 1.6658244844092496e-06,
+        "streak": 64
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851062135194e-14,
+        "angular": 1.0206213017632266e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 149,
+    "sim_s": 7.9499999999993465,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896819230647207e-07,
+        "angular": 1.6658250261651707e-06,
+        "streak": 65
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851142306685e-14,
+        "angular": 9.872304078160973e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 150,
+    "sim_s": 7.999999999999341,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896820060822833e-07,
+        "angular": 1.6658255321198241e-06,
+        "streak": 66
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122115706436557e-14,
+        "angular": 9.635400567598006e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 151,
+    "sim_s": 8.049999999999358,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896820953239453e-07,
+        "angular": 1.6658260120671518e-06,
+        "streak": 67
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312572466412763e-14,
+        "angular": 9.989881012946935e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 152,
+    "sim_s": 8.099999999999374,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896821915275813e-07,
+        "angular": 1.6658264564100699e-06,
+        "streak": 68
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118515477534377e-14,
+        "angular": 1.0089814226621034e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 153,
+    "sim_s": 8.149999999999391,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896822802022255e-07,
+        "angular": 1.665826981788827e-06,
+        "streak": 69
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118508148501113e-14,
+        "angular": 1.043176065803318e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 154,
+    "sim_s": 8.199999999999408,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896823696227081e-07,
+        "angular": 1.6658275023911293e-06,
+        "streak": 70
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118514344750173e-14,
+        "angular": 9.627074204045499e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 155,
+    "sim_s": 8.249999999999424,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389682451412829e-07,
+        "angular": 1.6658281417337132e-06,
+        "streak": 71
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851330212246e-14,
+        "angular": 1.046981806937726e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 156,
+    "sim_s": 8.299999999999441,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896825349019575e-07,
+        "angular": 1.6658286536069066e-06,
+        "streak": 72
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.31185144756168e-14,
+        "angular": 1.0061756468039828e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 157,
+    "sim_s": 8.349999999999458,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896826180668932e-07,
+        "angular": 1.665829151284744e-06,
+        "streak": 73
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851008489755e-14,
+        "angular": 9.930938331665538e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 158,
+    "sim_s": 8.399999999999475,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896826905039978e-07,
+        "angular": 1.6658297666452381e-06,
+        "streak": 74
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114912884933512e-14,
+        "angular": 9.5441758757383e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 159,
+    "sim_s": 8.449999999999491,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389682775049691e-07,
+        "angular": 1.665830227597435e-06,
+        "streak": 75
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114908561748237e-14,
+        "angular": 1.0131821907045861e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 160,
+    "sim_s": 8.499999999999508,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896828558084324e-07,
+        "angular": 1.6658307515191394e-06,
+        "streak": 76
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311850917750694e-14,
+        "angular": 9.899689639215841e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 161,
+    "sim_s": 8.549999999999525,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896829449828964e-07,
+        "angular": 1.6658312765166125e-06,
+        "streak": 77
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118514857421683e-14,
+        "angular": 9.604749479911563e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 162,
+    "sim_s": 8.599999999999541,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389683021640091e-07,
+        "angular": 1.6658318739219802e-06,
+        "streak": 78
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490400308948e-14,
+        "angular": 9.900760120014555e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 163,
+    "sim_s": 8.649999999999558,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896831096225337e-07,
+        "angular": 1.6658323316193362e-06,
+        "streak": 79
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511266675066e-14,
+        "angular": 9.924948781711226e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 164,
+    "sim_s": 8.699999999999575,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896831834783587e-07,
+        "angular": 1.665832946948879e-06,
+        "streak": 80
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311850998963753e-14,
+        "angular": 1.0233913195272274e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 165,
+    "sim_s": 8.749999999999591,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896832711358815e-07,
+        "angular": 1.6658334731962389e-06,
+        "streak": 81
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510403478498e-14,
+        "angular": 9.82580125752058e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 166,
+    "sim_s": 8.799999999999608,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389683352576353e-07,
+        "angular": 1.6658339981728223e-06,
+        "streak": 82
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.31149056948421e-14,
+        "angular": 1.0134924271541876e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 167,
+    "sim_s": 8.849999999999625,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896834336394685e-07,
+        "angular": 1.6658344435888053e-06,
+        "streak": 83
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511113221823e-14,
+        "angular": 1.0309049742910998e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 168,
+    "sim_s": 8.899999999999642,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.38968351355638e-07,
+        "angular": 1.6658350171289776e-06,
+        "streak": 84
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511830964005e-14,
+        "angular": 1.003971115626268e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 169,
+    "sim_s": 8.949999999999658,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389683597526298e-07,
+        "angular": 1.665835473139622e-06,
+        "streak": 85
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490735021589e-14,
+        "angular": 9.90836360441292e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 170,
+    "sim_s": 8.999999999999675,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896836809363646e-07,
+        "angular": 1.6658360229460877e-06,
+        "streak": 86
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122119175728596e-14,
+        "angular": 9.89240226997442e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 171,
+    "sim_s": 9.049999999999692,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389683767052117e-07,
+        "angular": 1.6658365596501719e-06,
+        "streak": 87
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512402720402e-14,
+        "angular": 1.0080481134861663e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 172,
+    "sim_s": 9.099999999999708,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896838525537845e-07,
+        "angular": 1.6658371098966105e-06,
+        "streak": 88
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118516042425286e-14,
+        "angular": 9.855311102565826e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 173,
+    "sim_s": 9.149999999999725,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896839428080943e-07,
+        "angular": 1.6658375912372576e-06,
+        "streak": 89
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312211636409941e-14,
+        "angular": 9.817658700344095e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 174,
+    "sim_s": 9.199999999999742,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896840384930166e-07,
+        "angular": 1.6658380868152198e-06,
+        "streak": 90
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512054924516e-14,
+        "angular": 1.0102231307492115e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 175,
+    "sim_s": 9.249999999999758,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896841211504768e-07,
+        "angular": 1.6658386813336e-06,
+        "streak": 91
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312211671769944e-14,
+        "angular": 9.96407042075209e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 176,
+    "sim_s": 9.299999999999775,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896842059925637e-07,
+        "angular": 1.6658392044264389e-06,
+        "streak": 92
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851280283696e-14,
+        "angular": 9.937580147894104e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 177,
+    "sim_s": 9.349999999999792,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896842858915035e-07,
+        "angular": 1.665839695373068e-06,
+        "streak": 93
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490388207812e-14,
+        "angular": 1.0434937849298815e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 178,
+    "sim_s": 9.399999999999809,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896843621127164e-07,
+        "angular": 1.6658402633040455e-06,
+        "streak": 94
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122118712580133e-14,
+        "angular": 1.0094779882631004e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 179,
+    "sim_s": 9.449999999999825,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389684443838455e-07,
+        "angular": 1.6658407643920366e-06,
+        "streak": 95
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.31185146849566e-14,
+        "angular": 9.76801087400612e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 180,
+    "sim_s": 9.499999999999842,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896845369375882e-07,
+        "angular": 1.6658412594235377e-06,
+        "streak": 96
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511329033363e-14,
+        "angular": 1.0005957227053757e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 181,
+    "sim_s": 9.549999999999859,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896846070967526e-07,
+        "angular": 1.6658418519580428e-06,
+        "streak": 97
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114908090534122e-14,
+        "angular": 9.76078895854295e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 182,
+    "sim_s": 9.599999999999875,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389684696320293e-07,
+        "angular": 1.6658423277908248e-06,
+        "streak": 98
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510455116162e-14,
+        "angular": 9.753965175635793e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 183,
+    "sim_s": 9.649999999999892,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896847762454848e-07,
+        "angular": 1.665842886684932e-06,
+        "streak": 99
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490536037424e-14,
+        "angular": 9.923580699960452e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 184,
+    "sim_s": 9.699999999999909,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896848613621687e-07,
+        "angular": 1.6658434200810616e-06,
+        "streak": 100
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118509770260755e-14,
+        "angular": 1.03029130237996e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 185,
+    "sim_s": 9.749999999999925,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896849428359264e-07,
+        "angular": 1.665843966706482e-06,
+        "streak": 101
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851202978997e-14,
+        "angular": 9.982750956007931e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 186,
+    "sim_s": 9.799999999999942,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389685022178184e-07,
+        "angular": 1.665844479006277e-06,
+        "streak": 102
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3111299718895268e-14,
+        "angular": 1.001556894464484e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 187,
+    "sim_s": 9.849999999999959,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389685107923865e-07,
+        "angular": 1.6658450390440832e-06,
+        "streak": 103
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122117776854364e-14,
+        "angular": 1.0258605320165535e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 188,
+    "sim_s": 9.899999999999975,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896851812550392e-07,
+        "angular": 1.6658455633251042e-06,
+        "streak": 104
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311490780514378e-14,
+        "angular": 1.0201031798150778e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 189,
+    "sim_s": 9.949999999999992,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896852630599847e-07,
+        "angular": 1.6658460808804982e-06,
+        "streak": 105
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311850819103952e-14,
+        "angular": 1.0203753574008982e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 190,
+    "sim_s": 10.000000000000009,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896853507347477e-07,
+        "angular": 1.6658465809101483e-06,
+        "streak": 106
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118513451685885e-14,
+        "angular": 1.0356904898257254e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 191,
+    "sim_s": 10.050000000000026,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389685439387158e-07,
+        "angular": 1.6658470773839223e-06,
+        "streak": 107
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114905265485757e-14,
+        "angular": 1.0076756494100528e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 192,
+    "sim_s": 10.100000000000042,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896855289113657e-07,
+        "angular": 1.6658476014314892e-06,
+        "streak": 108
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118513448862603e-14,
+        "angular": 1.027401373861597e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 193,
+    "sim_s": 10.150000000000059,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.38968561658217e-07,
+        "angular": 1.6658480695380872e-06,
+        "streak": 109
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114905915822788e-14,
+        "angular": 1.0007481560615797e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 194,
+    "sim_s": 10.200000000000076,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896857170753796e-07,
+        "angular": 1.6658485501106692e-06,
+        "streak": 110
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.31185112366241e-14,
+        "angular": 1.017748009575278e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 195,
+    "sim_s": 10.250000000000092,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896858020625672e-07,
+        "angular": 1.6658491062567004e-06,
+        "streak": 111
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312211921056955e-14,
+        "angular": 9.841435095685814e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 196,
+    "sim_s": 10.300000000000109,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896858720127868e-07,
+        "angular": 1.665849745774062e-06,
+        "streak": 112
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311850991868058e-14,
+        "angular": 9.820915094922004e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 197,
+    "sim_s": 10.350000000000126,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896859553341976e-07,
+        "angular": 1.6658502860085246e-06,
+        "streak": 113
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122117505469527e-14,
+        "angular": 1.0028654167940715e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 198,
+    "sim_s": 10.400000000000142,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389686047006513e-07,
+        "angular": 1.6658507987240538e-06,
+        "streak": 114
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851456078153e-14,
+        "angular": 9.842086763595609e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 199,
+    "sim_s": 10.45000000000016,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896861211890453e-07,
+        "angular": 1.6658512955177767e-06,
+        "streak": 115
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114905617227756e-14,
+        "angular": 1.0424836799191385e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 200,
+    "sim_s": 10.500000000000176,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389686207548129e-07,
+        "angular": 1.6658518171752365e-06,
+        "streak": 116
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851436092008e-14,
+        "angular": 1.0147175241049354e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 201,
+    "sim_s": 10.550000000000193,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896862931049915e-07,
+        "angular": 1.6658523818265173e-06,
+        "streak": 117
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511620679474e-14,
+        "angular": 9.671671524050618e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 202,
+    "sim_s": 10.60000000000021,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896863777686292e-07,
+        "angular": 1.6658528668225803e-06,
+        "streak": 118
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118516729653735e-14,
+        "angular": 9.976636053028737e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 203,
+    "sim_s": 10.650000000000226,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896864525514278e-07,
+        "angular": 1.6658534687046187e-06,
+        "streak": 119
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511828912812e-14,
+        "angular": 9.909634133398641e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 204,
+    "sim_s": 10.700000000000243,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896865285445975e-07,
+        "angular": 1.665853970708443e-06,
+        "streak": 120
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851047309267e-14,
+        "angular": 1.0043820627615374e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 205,
+    "sim_s": 10.75000000000026,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389686614577586e-07,
+        "angular": 1.6658544814573605e-06,
+        "streak": 121
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114904346104937e-14,
+        "angular": 9.857240403440708e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 206,
+    "sim_s": 10.800000000000276,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389686702744527e-07,
+        "angular": 1.6658549969647496e-06,
+        "streak": 122
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118513573938342e-14,
+        "angular": 9.816787686890915e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 207,
+    "sim_s": 10.850000000000293,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896867820511287e-07,
+        "angular": 1.6658554680643845e-06,
+        "streak": 123
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511990776124e-14,
+        "angular": 9.837382901887478e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 208,
+    "sim_s": 10.90000000000031,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896868688006057e-07,
+        "angular": 1.6658560157806978e-06,
+        "streak": 124
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512925279205e-14,
+        "angular": 9.679834586965978e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 209,
+    "sim_s": 10.950000000000326,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896869408909668e-07,
+        "angular": 1.665856582845938e-06,
+        "streak": 125
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851451769134e-14,
+        "angular": 1.0228806523703943e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 210,
+    "sim_s": 11.000000000000343,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896870276991275e-07,
+        "angular": 1.6658571216331664e-06,
+        "streak": 126
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511811561747e-14,
+        "angular": 1.002453097617052e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 211,
+    "sim_s": 11.05000000000036,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896871064672653e-07,
+        "angular": 1.6658576258160865e-06,
+        "streak": 127
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512072897996e-14,
+        "angular": 1.0004985795708082e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 212,
+    "sim_s": 11.100000000000376,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896871962783966e-07,
+        "angular": 1.6658581208593949e-06,
+        "streak": 128
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118515373254387e-14,
+        "angular": 9.707363920502693e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 213,
+    "sim_s": 11.150000000000393,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896872966148368e-07,
+        "angular": 1.665858570653394e-06,
+        "streak": 129
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118514568647666e-14,
+        "angular": 9.952189297877935e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 214,
+    "sim_s": 11.20000000000041,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389687386846072e-07,
+        "angular": 1.665859106057174e-06,
+        "streak": 130
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851264552523e-14,
+        "angular": 9.809666493127399e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 215,
+    "sim_s": 11.250000000000426,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896874741010772e-07,
+        "angular": 1.6658596333085612e-06,
+        "streak": 131
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312211512350853e-14,
+        "angular": 9.972864952688082e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 216,
+    "sim_s": 11.300000000000443,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896875557004925e-07,
+        "angular": 1.6658601868705083e-06,
+        "streak": 132
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122117940966668e-14,
+        "angular": 1.0056891422273436e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 217,
+    "sim_s": 11.35000000000046,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896876346392388e-07,
+        "angular": 1.6658607760805082e-06,
+        "streak": 133
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114907468907075e-14,
+        "angular": 1.0129624590336276e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 218,
+    "sim_s": 11.400000000000476,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896877141058426e-07,
+        "angular": 1.6658613419783392e-06,
+        "streak": 134
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851424832805e-14,
+        "angular": 1.035801854460715e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 219,
+    "sim_s": 11.450000000000493,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896877995956792e-07,
+        "angular": 1.6658617987997564e-06,
+        "streak": 135
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511637759073e-14,
+        "angular": 1.039137064839208e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 220,
+    "sim_s": 11.50000000000051,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896878853629322e-07,
+        "angular": 1.6658623283293933e-06,
+        "streak": 136
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114906913198033e-14,
+        "angular": 1.00423822583606e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 221,
+    "sim_s": 11.550000000000527,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896879613855871e-07,
+        "angular": 1.6658628623861902e-06,
+        "streak": 137
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510088899118e-14,
+        "angular": 1.022689439367053e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 222,
+    "sim_s": 11.600000000000543,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389688048366682e-07,
+        "angular": 1.6658634256742952e-06,
+        "streak": 138
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114907557409922e-14,
+        "angular": 1.0251436564900715e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 223,
+    "sim_s": 11.65000000000056,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896881293950397e-07,
+        "angular": 1.6658639424001986e-06,
+        "streak": 139
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122120747184958e-14,
+        "angular": 9.993277854555847e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 224,
+    "sim_s": 11.700000000000577,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896882066419725e-07,
+        "angular": 1.6658644849915325e-06,
+        "streak": 140
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851006649431e-14,
+        "angular": 9.839221087922189e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 225,
+    "sim_s": 11.750000000000593,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896882881760055e-07,
+        "angular": 1.665865019147958e-06,
+        "streak": 141
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122120895997127e-14,
+        "angular": 1.0286553180847162e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 226,
+    "sim_s": 11.80000000000061,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389688371326121e-07,
+        "angular": 1.6658654789636968e-06,
+        "streak": 142
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118510415018438e-14,
+        "angular": 9.629995393283746e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 227,
+    "sim_s": 11.850000000000627,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896884627019255e-07,
+        "angular": 1.6658659962238716e-06,
+        "streak": 143
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.312211761548876e-14,
+        "angular": 9.903033168152998e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 228,
+    "sim_s": 11.900000000000643,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896885380217244e-07,
+        "angular": 1.6658665249504793e-06,
+        "streak": 144
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851244654525e-14,
+        "angular": 9.521627239319681e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 229,
+    "sim_s": 11.95000000000066,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896886192785286e-07,
+        "angular": 1.6658671034828134e-06,
+        "streak": 145
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511970034727e-14,
+        "angular": 9.9468613318182e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 230,
+    "sim_s": 12.000000000000677,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896887019916154e-07,
+        "angular": 1.665867615711148e-06,
+        "streak": 146
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122119610169503e-14,
+        "angular": 9.904515234502913e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 231,
+    "sim_s": 12.050000000000693,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389688785536108e-07,
+        "angular": 1.6658681012601967e-06,
+        "streak": 147
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114907756282028e-14,
+        "angular": 9.981457699157576e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 232,
+    "sim_s": 12.10000000000071,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389688872726926e-07,
+        "angular": 1.6658686277417032e-06,
+        "streak": 148
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511198111928e-14,
+        "angular": 9.966462664036443e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 233,
+    "sim_s": 12.150000000000727,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896889564850885e-07,
+        "angular": 1.665869124697507e-06,
+        "streak": 149
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311850994989834e-14,
+        "angular": 9.860917375815608e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 234,
+    "sim_s": 12.200000000000744,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389689054825418e-07,
+        "angular": 1.6658696018129494e-06,
+        "streak": 150
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511499264712e-14,
+        "angular": 1.004114407189154e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 235,
+    "sim_s": 12.25000000000076,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389689143716097e-07,
+        "angular": 1.6658701490460287e-06,
+        "streak": 151
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118509525183754e-14,
+        "angular": 1.0278296797572906e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 236,
+    "sim_s": 12.300000000000777,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896892322803545e-07,
+        "angular": 1.6658707559961617e-06,
+        "streak": 152
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851420561102e-14,
+        "angular": 9.638181354474982e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 237,
+    "sim_s": 12.350000000000794,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896893144555523e-07,
+        "angular": 1.6658712567677017e-06,
+        "streak": 153
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3122119637198566e-14,
+        "angular": 9.933745423679993e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 238,
+    "sim_s": 12.40000000000081,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896893935001016e-07,
+        "angular": 1.6658718055795693e-06,
+        "streak": 154
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118509176150337e-14,
+        "angular": 9.866434388631414e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 239,
+    "sim_s": 12.450000000000827,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896894720687628e-07,
+        "angular": 1.6658723701072468e-06,
+        "streak": 155
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114908045161143e-14,
+        "angular": 1.0144247502790427e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 240,
+    "sim_s": 12.500000000000844,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896895503666763e-07,
+        "angular": 1.6658729004325424e-06,
+        "streak": 156
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118512654207003e-14,
+        "angular": 9.986288786052466e-16,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 241,
+    "sim_s": 12.55000000000086,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896896333589912e-07,
+        "angular": 1.6658734266642961e-06,
+        "streak": 157
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3114906195642985e-14,
+        "angular": 1.0133468780038482e-15,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 242,
+    "sim_s": 12.600000000000877,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896897174283422e-07,
+        "angular": 1.6658739353517186e-06,
+        "streak": 158
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.004522632709596866,
+        "angular": 0.3438548339622616,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 243,
+    "sim_s": 12.650000000000894,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896898029053875e-07,
+        "angular": 1.665874462342723e-06,
+        "streak": 159
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.0026174106100227707,
+        "angular": 0.07266088324107277,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 244,
+    "sim_s": 12.70000000000091,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896898846833496e-07,
+        "angular": 1.665874982519991e-06,
+        "streak": 160
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.009999428010885799,
+        "angular": 0.5489172060375979,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 245,
+    "sim_s": 12.750000000000927,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389689973953418e-07,
+        "angular": 1.665875479297855e-06,
+        "streak": 161
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.001761691507932263,
+        "angular": 0.06723928009768233,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 246,
+    "sim_s": 12.800000000000944,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896900435989185e-07,
+        "angular": 1.6658760653492792e-06,
+        "streak": 162
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.0007259255740654578,
+        "angular": 0.02813680987297942,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 247,
+    "sim_s": 12.85000000000096,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389690121823704e-07,
+        "angular": 1.6658765858599317e-06,
+        "streak": 163
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.000878822109743693,
+        "angular": 0.05629748202815632,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 248,
+    "sim_s": 12.900000000000977,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896902145894006e-07,
+        "angular": 1.6658770991583296e-06,
+        "streak": 164
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.0007127722539650582,
+        "angular": 0.0443939298319899,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 249,
+    "sim_s": 12.950000000000994,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896902961924366e-07,
+        "angular": 1.665877664642892e-06,
+        "streak": 165
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.0009946649919744949,
+        "angular": 0.07054742799648184,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 250,
+    "sim_s": 13.00000000000101,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896903748355775e-07,
+        "angular": 1.6658781773089664e-06,
+        "streak": 166
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.0005128187176030921,
+        "angular": 0.033679790829452744,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 251,
+    "sim_s": 13.050000000001027,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896904565379483e-07,
+        "angular": 1.6658787154564093e-06,
+        "streak": 167
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.0001632591557280685,
+        "angular": 0.013962804332912858,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 252,
+    "sim_s": 13.100000000001044,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896905433237328e-07,
+        "angular": 1.6658792048996146e-06,
+        "streak": 168
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.0009943397756286031,
+        "angular": 0.0545883445382889,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 253,
+    "sim_s": 13.15000000000106,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896906337690504e-07,
+        "angular": 1.6658797401249388e-06,
+        "streak": 169
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.001505811643641693,
+        "angular": 0.08821348703286597,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 254,
+    "sim_s": 13.200000000001078,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896907196523573e-07,
+        "angular": 1.665880189810129e-06,
+        "streak": 170
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 0.003870881617202566,
+        "angular": 0.24996787073687884,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 255,
+    "sim_s": 13.250000000001094,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896908203582405e-07,
+        "angular": 1.665880640487663e-06,
+        "streak": 171
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.10168515644882005,
+        "angular": 0.2974546163008282,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 256,
+    "sim_s": 13.300000000001111,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896909118377213e-07,
+        "angular": 1.6658812342729607e-06,
+        "streak": 172
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.1467726937663017,
+        "angular": 0.36354312660704174,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 257,
+    "sim_s": 13.350000000001128,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896909849365884e-07,
+        "angular": 1.665881769421809e-06,
+        "streak": 173
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.16482806323294202,
+        "angular": 0.3405202765495125,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 258,
+    "sim_s": 13.400000000001144,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896910677596153e-07,
+        "angular": 1.665882311938184e-06,
+        "streak": 174
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2050263813362297,
+        "angular": 0.18757443409001268,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 259,
+    "sim_s": 13.450000000001161,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896911560845481e-07,
+        "angular": 1.6658828073329407e-06,
+        "streak": 175
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.20840174087311425,
+        "angular": 0.20988596455177955,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 260,
+    "sim_s": 13.500000000001178,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896912346498641e-07,
+        "angular": 1.665883396235855e-06,
+        "streak": 176
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2212463932245715,
+        "angular": 0.19154435185129862,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 261,
+    "sim_s": 13.550000000001194,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896913200829738e-07,
+        "angular": 1.6658838522106394e-06,
+        "streak": 177
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2298159982784559,
+        "angular": 0.19940523529882917,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 262,
+    "sim_s": 13.600000000001211,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896913986221613e-07,
+        "angular": 1.6658844196376548e-06,
+        "streak": 178
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.22748938183120998,
+        "angular": 0.2530303705029853,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 263,
+    "sim_s": 13.650000000001228,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389691478625097e-07,
+        "angular": 1.665884963469341e-06,
+        "streak": 179
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2354038474530919,
+        "angular": 0.24043357980941768,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 264,
+    "sim_s": 13.700000000001245,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896915600506882e-07,
+        "angular": 1.6658854865407777e-06,
+        "streak": 180
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.23718896118195026,
+        "angular": 0.21683357911596324,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 265,
+    "sim_s": 13.750000000001261,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896916382462494e-07,
+        "angular": 1.6658860289899733e-06,
+        "streak": 181
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.24032852704762456,
+        "angular": 0.2645439450160087,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 266,
+    "sim_s": 13.800000000001278,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896917261223046e-07,
+        "angular": 1.6658865435790103e-06,
+        "streak": 182
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2394207452331065,
+        "angular": 0.27400511315190546,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 267,
+    "sim_s": 13.850000000001295,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896918002843913e-07,
+        "angular": 1.6658871132400197e-06,
+        "streak": 183
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.236967255767831,
+        "angular": 0.3041484921300651,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 268,
+    "sim_s": 13.900000000001311,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896918765138225e-07,
+        "angular": 1.6658876394951273e-06,
+        "streak": 184
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2364076717586053,
+        "angular": 0.327623076409439,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 269,
+    "sim_s": 13.950000000001328,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896919690270594e-07,
+        "angular": 1.6658880769153745e-06,
+        "streak": 185
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2324442830530847,
+        "angular": 0.3746995741774249,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 270,
+    "sim_s": 14.000000000001345,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896920510562496e-07,
+        "angular": 1.6658886689230791e-06,
+        "streak": 186
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.22938186042729358,
+        "angular": 0.4071029605527286,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 271,
+    "sim_s": 14.050000000001361,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896921374090418e-07,
+        "angular": 1.665889211691427e-06,
+        "streak": 187
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2254627622111051,
+        "angular": 0.4391093667826129,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 272,
+    "sim_s": 14.100000000001378,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896922244325426e-07,
+        "angular": 1.6658897089379672e-06,
+        "streak": 188
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.22467109706356017,
+        "angular": 0.4467153682027468,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 273,
+    "sim_s": 14.150000000001395,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389692309674202e-07,
+        "angular": 1.6658902072143795e-06,
+        "streak": 189
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.21734528186934698,
+        "angular": 0.48843972199098706,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 274,
+    "sim_s": 14.200000000001411,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896923954803635e-07,
+        "angular": 1.6658907135466906e-06,
+        "streak": 190
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.21290518678828185,
+        "angular": 0.49230720551181323,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 275,
+    "sim_s": 14.250000000001428,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896924872932542e-07,
+        "angular": 1.6658911756379076e-06,
+        "streak": 191
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.20876215236221124,
+        "angular": 0.5061803028447514,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 276,
+    "sim_s": 14.300000000001445,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896925874688603e-07,
+        "angular": 1.6658916718043088e-06,
+        "streak": 192
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.2027283590933281,
+        "angular": 0.48805663204302524,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 277,
+    "sim_s": 14.350000000001462,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.38969266383394e-07,
+        "angular": 1.6658922892585368e-06,
+        "streak": 193
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.19115583927623067,
+        "angular": 0.5072779776193732,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 278,
+    "sim_s": 14.400000000001478,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896927433536305e-07,
+        "angular": 1.6658928301757028e-06,
+        "streak": 194
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.18476268324768708,
+        "angular": 0.5095978267313549,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 279,
+    "sim_s": 14.450000000001495,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389692835620995e-07,
+        "angular": 1.665893308171685e-06,
+        "streak": 195
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.1873884594242841,
+        "angular": 0.5102636168236051,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 280,
+    "sim_s": 14.500000000001512,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896929083595063e-07,
+        "angular": 1.6658939085811361e-06,
+        "streak": 196
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.17179171985656733,
+        "angular": 0.5208203923505476,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 281,
+    "sim_s": 14.550000000001528,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389692991788569e-07,
+        "angular": 1.6658943529309092e-06,
+        "streak": 197
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.16649066122437456,
+        "angular": 0.510776309077778,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 282,
+    "sim_s": 14.600000000001545,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389693069918824e-07,
+        "angular": 1.6658949221693856e-06,
+        "streak": 198
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.14506480793561555,
+        "angular": 0.5360903402100466,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 283,
+    "sim_s": 14.650000000001562,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389693147232916e-07,
+        "angular": 1.665895476004998e-06,
+        "streak": 199
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.14296964202975576,
+        "angular": 0.5208423916687265,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 284,
+    "sim_s": 14.700000000001578,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896932314334758e-07,
+        "angular": 1.6658959836367e-06,
+        "streak": 200
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.12192316687193377,
+        "angular": 0.5387367555861877,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 285,
+    "sim_s": 14.750000000001595,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896933179508454e-07,
+        "angular": 1.6658965500036139e-06,
+        "streak": 201
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.10428820442215987,
+        "angular": 0.5388077664816723,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 286,
+    "sim_s": 14.800000000001612,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389693400061213e-07,
+        "angular": 1.6658971037486418e-06,
+        "streak": 202
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.09592249185697307,
+        "angular": 0.5381886567028418,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 287,
+    "sim_s": 14.850000000001629,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389693487336099e-07,
+        "angular": 1.665897557838987e-06,
+        "streak": 203
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.08156236196768295,
+        "angular": 0.5445325888421931,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 288,
+    "sim_s": 14.900000000001645,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896935594516862e-07,
+        "angular": 1.6658981418214862e-06,
+        "streak": 204
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.07561583557619872,
+        "angular": 0.5170338841043679,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 289,
+    "sim_s": 14.950000000001662,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896936405866296e-07,
+        "angular": 1.6658986816396634e-06,
+        "streak": 205
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06988424731487886,
+        "angular": 0.5064706424671576,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 290,
+    "sim_s": 15.000000000001679,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389693726605239e-07,
+        "angular": 1.6658991562171038e-06,
+        "streak": 206
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.057235809408517954,
+        "angular": 0.4866299560052053,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 291,
+    "sim_s": 15.050000000001695,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896938107102044e-07,
+        "angular": 1.6658997325067359e-06,
+        "streak": 207
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.053081328249624325,
+        "angular": 0.49943067291137583,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 292,
+    "sim_s": 15.100000000001712,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896938920921927e-07,
+        "angular": 1.665900204091903e-06,
+        "streak": 208
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06182164631615974,
+        "angular": 0.5002791549023273,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 293,
+    "sim_s": 15.150000000001729,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389693978051193e-07,
+        "angular": 1.6659007699104778e-06,
+        "streak": 209
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.07209493816153802,
+        "angular": 0.45233036684569883,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 294,
+    "sim_s": 15.200000000001745,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389694064473911e-07,
+        "angular": 1.665901259794318e-06,
+        "streak": 210
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06282725674255744,
+        "angular": 0.46367175736482397,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 295,
+    "sim_s": 15.250000000001762,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896941648179825e-07,
+        "angular": 1.6659016850523834e-06,
+        "streak": 211
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06886766808953183,
+        "angular": 0.4249248150452456,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 296,
+    "sim_s": 15.300000000001779,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896942623293868e-07,
+        "angular": 1.6659021829028262e-06,
+        "streak": 212
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.05770901387886831,
+        "angular": 0.4287007736739429,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 297,
+    "sim_s": 15.350000000001796,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389694340293999e-07,
+        "angular": 1.6659027825295853e-06,
+        "streak": 213
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.0635729928259443,
+        "angular": 0.40395129027149473,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 298,
+    "sim_s": 15.400000000001812,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896944225388457e-07,
+        "angular": 1.6659033126993495e-06,
+        "streak": 214
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.055583779758869176,
+        "angular": 0.3978682677839164,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 299,
+    "sim_s": 15.450000000001829,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896944996917948e-07,
+        "angular": 1.6659038862694102e-06,
+        "streak": 215
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.061941513908494145,
+        "angular": 0.36131419645142643,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 300,
+    "sim_s": 15.500000000001846,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896945807572218e-07,
+        "angular": 1.665904432443316e-06,
+        "streak": 216
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.059298400173557066,
+        "angular": 0.3284286782175397,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 301,
+    "sim_s": 15.550000000001862,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389694663968618e-07,
+        "angular": 1.665904974490934e-06,
+        "streak": 217
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06494049759065337,
+        "angular": 0.31008600314354984,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 302,
+    "sim_s": 15.600000000001879,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896947370950158e-07,
+        "angular": 1.6659054957791426e-06,
+        "streak": 218
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.05964115022332577,
+        "angular": 0.2768088702224558,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 303,
+    "sim_s": 15.650000000001896,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896948191252257e-07,
+        "angular": 1.6659060592660258e-06,
+        "streak": 219
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06438321005402546,
+        "angular": 0.26280859444974164,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 304,
+    "sim_s": 15.700000000001912,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389694903779811e-07,
+        "angular": 1.6659065454724855e-06,
+        "streak": 220
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06646433674774899,
+        "angular": 0.24796553527861187,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 305,
+    "sim_s": 15.75000000000193,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896949896517833e-07,
+        "angular": 1.6659070819917976e-06,
+        "streak": 221
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06642752795478943,
+        "angular": 0.2475105755199988,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 306,
+    "sim_s": 15.800000000001946,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896950789045423e-07,
+        "angular": 1.665907557688604e-06,
+        "streak": 222
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06517875535713626,
+        "angular": 0.20766435012870815,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 307,
+    "sim_s": 15.850000000001963,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896951563897142e-07,
+        "angular": 1.6659081302428501e-06,
+        "streak": 223
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.06369538003310275,
+        "angular": 0.19673437655631854,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 308,
+    "sim_s": 15.90000000000198,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896952404667887e-07,
+        "angular": 1.6659086509099114e-06,
+        "streak": 224
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": true,
+        "linear": 0.04528405734336068,
+        "angular": 0.7793047254186781,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 309,
+    "sim_s": 15.950000000001996,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.38969532184727e-07,
+        "angular": 1.6659091878510256e-06,
+        "streak": 225
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": true,
+        "linear": 0.03568334889698655,
+        "angular": 0.6087194405163422,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 310,
+    "sim_s": 16.00000000000201,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389695395889007e-07,
+        "angular": 1.665909735638877e-06,
+        "streak": 226
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": true,
+        "linear": 0.03384902134182696,
+        "angular": 0.5828485054951815,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 311,
+    "sim_s": 16.050000000001983,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896954909707425e-07,
+        "angular": 1.6659101595112019e-06,
+        "streak": 227
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": true,
+        "linear": 0.022002613516448805,
+        "angular": 0.4266427840545976,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 312,
+    "sim_s": 16.100000000001955,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896955692048895e-07,
+        "angular": 1.6659107561075724e-06,
+        "streak": 228
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": true,
+        "linear": 0.02234515413422249,
+        "angular": 0.4316526799755347,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 313,
+    "sim_s": 16.150000000001928,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896956551089561e-07,
+        "angular": 1.6659112165316784e-06,
+        "streak": 229
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.025313922656370526,
+        "angular": 0.2142978489130048,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 314,
+    "sim_s": 16.2000000000019,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896957451787986e-07,
+        "angular": 1.6659117478384935e-06,
+        "streak": 230
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": true,
+        "linear": 0.01347496075457603,
+        "angular": 0.045397391052648214,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 315,
+    "sim_s": 16.250000000001872,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389695837036262e-07,
+        "angular": 1.6659122261421638e-06,
+        "streak": 231
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": true,
+        "linear": 0.006067006186603066,
+        "angular": 0.3121373517114342,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 316,
+    "sim_s": 16.300000000001845,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896959359168093e-07,
+        "angular": 1.6659126802870716e-06,
+        "streak": 232
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 0.01847907302831647,
+        "angular": 0.8212873361119023,
+        "streak": 0
+      }
+    }
+  },
+  {
+    "step": 317,
+    "sim_s": 16.350000000001817,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896960185382214e-07,
+        "angular": 1.6659132461607395e-06,
+        "streak": 233
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 0.00837685839306574,
+        "angular": 0.3538248600643609,
+        "streak": 1
+      }
+    }
+  },
+  {
+    "step": 318,
+    "sim_s": 16.40000000000179,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389696098272662e-07,
+        "angular": 1.6659138547424583e-06,
+        "streak": 234
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 4.171750037398565e-05,
+        "angular": 0.0018856044328673576,
+        "streak": 2
+      }
+    }
+  },
+  {
+    "step": 319,
+    "sim_s": 16.45000000000176,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.38969617968109e-07,
+        "angular": 1.6659143322454285e-06,
+        "streak": 235
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 1.2403962804648623e-06,
+        "angular": 5.3101941986175584e-05,
+        "streak": 3
+      }
+    }
+  },
+  {
+    "step": 320,
+    "sim_s": 16.500000000001734,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3896962558327067e-07,
+        "angular": 1.6659149503780732e-06,
+        "streak": 236
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 2.7828324035124193e-07,
+        "angular": 1.5413032974620696e-06,
+        "streak": 4
+      }
+    }
+  },
+  {
+    "step": 321,
+    "sim_s": 16.550000000001706,
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389696345573469e-07,
+        "angular": 1.6659154113723558e-06,
+        "streak": 237
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 2.768296089974988e-07,
+        "angular": 3.755750117983046e-07,
+        "streak": 5
+      }
+    }
+  }
+]

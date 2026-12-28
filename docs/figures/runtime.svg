@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 346" width="1080" height="346" role="img" aria-labelledby="title desc">
   <title id="title">Planning、Policy 和 Control 的两条反馈回路</title>
-  <desc id="desc">规划层看图排出抓取顺序，策略层根据实时位姿调整下一步，控制层驱动机械臂。每步更新状态，每件核对入篮结果。</desc>
+  <desc id="desc">规划层根据画面选择剩余目标，策略层预测动作块，控制层驱动机械臂。每步更新状态，每件复查放置结果。</desc>
   <style>
     text{font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC",sans-serif}
     .overline{font-weight:700;letter-spacing:1.7px;font-size:15px}
@@ -19,12 +19,12 @@
   <g transform="translate(47 62)">
     <text class="overline" fill="#90c1ff">SYSTEM 2</text>
     <text class="name" y="46">Planning</text>
-    <text class="body" y="87">看图，安排抓取顺序</text>
+    <text class="body" y="87">看图，选择剩余目标</text>
   </g>
   <g transform="translate(432 62)">
     <text class="overline" fill="#65e1c5">SYSTEM 1</text>
     <text class="name" y="46">Policy</text>
-    <text class="body" y="87">根据位姿生成下一步动作</text>
+    <text class="body" y="87">用双相机和状态预测动作块</text>
   </g>
   <g transform="translate(817 62)">
     <text class="overline" fill="#ffca82">SYSTEM 0</text>
@@ -36,7 +36,7 @@
   </g>
   <text class="signal" x="347" y="89">单件指令</text><text class="signal" x="732" y="89">一步动作</text>
   <path class="edge" stroke="#65e1c5" d="M877 183v33q0 14-14 14h-31M585 230h-31q-14 0-14-14v-26l-7 8m7-8 7 8"/>
-  <text class="return" x="708" y="237" fill="#77e6ce">每步返回物品和机械臂状态</text>
+  <text class="return" x="708" y="237" fill="#77e6ce">每步返回图像和机械臂状态</text>
   <path class="edge" stroke="#90c1ff" d="M973 183v96q0 14-14 14H733M397 293H169q-14 0-14-14v-89l-7 8m7-8 7 8"/>
   <text class="return" x="565" y="300" fill="#a7ceff">逐件核对放置结果，决定继续或停止</text>
 </svg>

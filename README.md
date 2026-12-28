@@ -1,32 +1,39 @@
 # Franka Policy Runtime
 
-一句中文指令，仿真机械臂看图排出抓取顺序，再把桌上的七件物品逐一收进篮子。
+**同一句指令，机械臂可能需要动两次、一次，也可能一次都不用动。** 这个项目让仿真 Franka 看桌面决定下一件要做什么，放好一件再看一次。
 
-> 把桌面所有的东西都逐一放到篮子里。
+> 帮我整理桌面，把碗放到盘子上，酒瓶放回酒架，已经放好的东西不用动。
 
 <p align="center">
-  <a href="docs/evidence/clear-table/continuous.mp4"><img src="docs/evidence/clear-table/preview.gif" width="740" alt="一个连续仿真回合。Franka 依次收起两只扁盒、两只罐头、牛奶、橙汁和番茄酱瓶，最后退开，露出放好七件物品的篮子。"></a>
+  <a href="docs/evidence/goal-pair/continuous.mp4"><img src="docs/evidence/goal-pair/preview.gif" width="500" alt="同一个仿真回合里，Franka 把碗放到盘子上，空爪退开，再把酒瓶横放到酒架上。"></a>
 </p>
 
-**[观看完整录像 · 1 分 17 秒](docs/evidence/clear-table/continuous.mp4)**　[逐件核对记录](docs/evidence/clear-table/)　[快速验证](#快速验证)　[![Core checks](https://github.com/feibin95/franka-policy-runtime/actions/workflows/core.yml/badge.svg)](https://github.com/feibin95/franka-policy-runtime/actions/workflows/core.yml)
+**[连续原片 · 16.1 秒](docs/evidence/goal-pair/continuous.mp4)**　[查看相机画面与规划记录](docs/evidence/goal-pair/)　[快速验证](#快速验证)　[![Core checks](https://github.com/feibin95/franka-policy-runtime/actions/workflows/core.yml/badge.svg)](https://github.com/feibin95/franka-policy-runtime/actions/workflows/core.yml)
 
-上图为 3 倍速预览。原片从空篮录到机械臂退开，只有一次初始化，全程无剪接。
+上图为 2 倍速预览。原片按仿真时间录制，保留全部 321 步，省去模型计算时仿真静止的等待。两次抓放都由 SmolWAM 生成动作，中间有一段固定的空爪退让。全程只初始化一次。
+
+## 换个起点，规划会变吗？
+
+| 用户开口时的桌面 | 规划器依次请求 | 实际结果 |
+| --- | --- | --- |
+| 两件都没放好 | 碗 → 酒瓶 | 两件放稳 |
+| 碗已在盘中 | 只放酒瓶 | 酒瓶归架，碗仍在盘中 |
+| 酒瓶已归架 | 只放碗 | 初态 00 放碗失败，初态 01 成功 |
+| 两件都已就位 | 观察后结束 | 0 次运动调用，步号停在 321 |
+
+最后一行最能说明规划层做了什么。录像结束后，新开一个对话，给它同一句话和当时的画面。规划器[看图后直接结束](docs/evidence/goal-pair/repeat/plan.json)，没有再次启动策略。反过来，选对目标也可能抓放失败。[逐次结果与失败记录](docs/evidence/goal-pair/cases.json)
 
 ## 从指令到控制
 
-用户说了要收什么、放到哪里，没给抓取顺序。规划器看到右侧的空篮和前排的两只扁盒，决定先腾出前排，再收罐头，最后处理高盒和瓶子。[查看原始计划](docs/evidence/clear-table/plan.json)
+![规划层选择剩余目标，策略层用相机与机器人状态预测动作，控制层执行并反馈。](docs/figures/runtime.svg)
 
-![Planning 根据图像安排顺序，Policy 根据实时位姿生成动作，Control 执行。每步更新状态，每件核对放置结果。](docs/figures/runtime.svg)
-
-| 哪一层 | 这段录像里，它负责什么 |
+| 层 | 录像里的工作 |
 | --- | --- |
-| [Planning · System 2](scripts/tabletop/plan.py) | 读取本回合第一帧，结合候选物品名称，生成一份不重不漏的七件计划。 |
-| [Policy · System 1](scripts/tabletop/run.py) | 读取仿真位姿，控制接近、夹取、抬升、搬运和松爪。每件结束都复查之前放好的物品。 |
-| [Control · System 0](src/robot_policy_demo/robot_policy_demo/arm_execution.py) | 每 50 ms 接收一条末端增量和夹爪指令，交给 OSC 驱动 Franka，返回物理步进结果。 |
+| [Planning · System 2](scripts/goal_pair/planner.py) | RPent 先看现场，选择一个目标。等执行反馈和新照片回来，再决定下一步。 |
+| [Policy · System 1](scripts/goal_pair/scene.py) | SmolWAM 根据单件指令、双相机和机械臂状态预测 16 步动作。调度器逐步取用，目标完成时丢弃余下动作。 |
+| [Control · System 0](src/robot_policy_demo/robot_policy_demo/arm_execution.py) | 每 50 ms 仿真时间执行一次末端增量与夹爪指令。LIBERO 的 OSC 驱动 Franka，MuJoCo 返回新状态。 |
 
-**这次能不能继续，取决于已经放好的东西还在不在。** 第 223 步，奶油奶酪盒放稳。第 415 步，系统同时核对奶油奶酪盒和黄油。到最后一次搬运，七件都必须在篮内、脱离夹爪并保持稳定。
-
-这段演示使用定制的 LIBERO 桌面和加宽的篮子。规划器看图排一次顺序，抓放程序使用仿真位姿和预设抓取参数。下列独立实验展示学习型策略、执行中断和恢复。
+这是在一个 LIBERO-Goal 场景里组合两项已有技能的实验。完成条件要求碗与酒瓶**同时**位于各自目的地、脱离夹爪并连续稳定 5 步。[原生单任务对照与组合判据](docs/evidence/goal-pair/#如何判定放好)
 
 ## 如果动作被打断
 
@@ -41,11 +48,11 @@
 ```bash
 git clone https://github.com/feibin95/franka-policy-runtime.git
 cd franka-policy-runtime
-python3 -B -m scripts.tabletop.verify docs/evidence/clear-table
+python3 -B -m scripts.goal_pair.verify docs/evidence/goal-pair --showcase
 python3 -B -m scripts.phase12.verify
 ```
 
-[从一句话重新运行七件演示](docs/evidence/clear-table/#复现) · [运行双物体恢复实验](docs/evidence/tabletop/#复现)
+[重新运行桌面整理](docs/evidence/goal-pair/#复现) · [运行双物体恢复实验](docs/evidence/tabletop/#复现) · [早期七件入篮演示，使用手写位姿抓放](docs/evidence/clear-table/)
 
 <details>
 <summary>运行轻量单元测试</summary>

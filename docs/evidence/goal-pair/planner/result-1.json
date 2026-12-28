@@ -1,0 +1,10 @@
+{
+  "target": "bowl",
+  "success": true,
+  "stable": [
+    "bowl"
+  ],
+  "can_continue": true,
+  "step": 163,
+  "reason": "target_reached"
+}

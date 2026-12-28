@@ -1,0 +1,307 @@
+[
+  {
+    "episode_id": "main-02",
+    "turn": "planner",
+    "initial_state_id": 0,
+    "observation_pose": true,
+    "request": "帮我整理桌面，把碗放到盘子上，酒瓶放回酒架，已经放好的东西不用动。",
+    "start": {
+      "start": 0,
+      "stable_before": [],
+      "state_before": "74be560aebbc35707b11d12c01717205af238ef5fe3dd9d3f80e90abfe7e8eeb"
+    },
+    "initial_image_sha256": "55b7e9988aa23eff68b15ec992ae183f3c2f1ac1c4308bd53d86e12ccaf80963",
+    "model": "gpt-6.2-sol",
+    "tools": [
+      "observe_scene",
+      "execute_wam",
+      "execute_wam",
+      "finish"
+    ],
+    "motions": [
+      {
+        "target": "bowl",
+        "instruction": "put the bowl on the plate",
+        "first_step": 1,
+        "last_step": 89,
+        "reason": "target_reached",
+        "success": true
+      },
+      {
+        "target": "wine_bottle",
+        "instruction": "put the wine bottle on the rack",
+        "first_step": 164,
+        "last_step": 321,
+        "reason": "target_reached",
+        "success": true
+      }
+    ],
+    "end": 321,
+    "final": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389696345573469e-07,
+        "angular": 1.6659154113723558e-06,
+        "streak": 237
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 2.768296089974988e-07,
+        "angular": 3.755750117983046e-07,
+        "streak": 5
+      }
+    },
+    "pair_success": true,
+    "reply": "碗已放到盘子上，酒瓶已放回酒架，两件都确认就位。"
+  },
+  {
+    "episode_id": "skip-bowl-01",
+    "turn": "planner",
+    "initial_state_id": 0,
+    "observation_pose": true,
+    "request": "帮我整理桌面，把碗放到盘子上，酒瓶放回酒架，已经放好的东西不用动。",
+    "start": {
+      "start": 163,
+      "stable_before": [
+        "bowl"
+      ],
+      "state_before": "e9ac5d808e27cb64ca6e0880c2d173bab3b8b7299590c2049a252dcf1d47b971"
+    },
+    "initial_image_sha256": "9d724eddc41859a8f3a07860b445f9311b183e3a258cd2c7fc5a075b4aea2f42",
+    "model": "gpt-6.2-sol",
+    "tools": [
+      "observe_scene",
+      "execute_wam",
+      "finish"
+    ],
+    "motions": [
+      {
+        "target": "wine_bottle",
+        "instruction": "put the wine bottle on the rack",
+        "first_step": 164,
+        "last_step": 321,
+        "reason": "target_reached",
+        "success": true
+      }
+    ],
+    "end": 321,
+    "final": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389696345573469e-07,
+        "angular": 1.6659154113723558e-06,
+        "streak": 237
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 2.768296089974988e-07,
+        "angular": 3.755750117983046e-07,
+        "streak": 5
+      }
+    },
+    "pair_success": true,
+    "reply": "碗原本就在盘子上，没有移动；酒瓶已成功放回酒架。"
+  },
+  {
+    "episode_id": "skip-wine_bottle-01",
+    "turn": "planner",
+    "initial_state_id": 0,
+    "observation_pose": true,
+    "request": "帮我整理桌面，把碗放到盘子上，酒瓶放回酒架，已经放好的东西不用动。",
+    "start": {
+      "start": 239,
+      "stable_before": [
+        "wine_bottle"
+      ],
+      "state_before": "a86469f2cc509059f468bc5b131f8b8acde369c75daf8c8827245dfb00fa2743"
+    },
+    "initial_image_sha256": "5ab37e89cf9984e316e9dc6006245f525de9a4808f5da271165e931053bf62da",
+    "model": "gpt-6.2-sol",
+    "tools": [
+      "observe_scene",
+      "execute_wam",
+      "finish"
+    ],
+    "motions": [
+      {
+        "target": "bowl",
+        "instruction": "put the bowl on the plate",
+        "first_step": 240,
+        "last_step": 519,
+        "reason": "exhausted",
+        "success": false
+      }
+    ],
+    "end": 519,
+    "final": {
+      "bowl": {
+        "on": false,
+        "contact": false,
+        "linear": 2.338562596177652e-14,
+        "angular": 1.0863185760867475e-15,
+        "streak": 0
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 2.700268831226765e-07,
+        "angular": 2.2802934462419019e-07,
+        "streak": 353
+      }
+    },
+    "pair_success": false,
+    "reply": "酒瓶原本就在酒架上，没有移动。尝试把碗放到盘子上，但未成功，且无法继续操作。"
+  },
+  {
+    "episode_id": "extra-02",
+    "turn": "planner",
+    "initial_state_id": 1,
+    "observation_pose": true,
+    "request": "帮我整理桌面，把碗放到盘子上，酒瓶放回酒架，已经放好的东西不用动。",
+    "start": {
+      "start": 235,
+      "stable_before": [
+        "wine_bottle"
+      ],
+      "state_before": "cbe7eae472930a6884de34dca107e37c09cb3961d87b15b421452ca53889cf9d"
+    },
+    "initial_image_sha256": "89fcd1481d4656084eb08cd9741ccdc6561a222843a20134a58aac02c18456bb",
+    "model": "gpt-6.2-sol",
+    "tools": [
+      "observe_scene",
+      "execute_wam",
+      "finish"
+    ],
+    "motions": [
+      {
+        "target": "bowl",
+        "instruction": "put the bowl on the plate",
+        "first_step": 236,
+        "last_step": 329,
+        "reason": "target_reached",
+        "success": true
+      }
+    ],
+    "end": 329,
+    "final": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 3.832200444808788e-06,
+        "angular": 0.00017436581348574697,
+        "streak": 5
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 2.6953744378352893e-07,
+        "angular": 3.003030292531202e-07,
+        "streak": 181
+      }
+    },
+    "pair_success": true,
+    "reply": "碗已成功放到盘子上；酒瓶原本就在酒架上，没有移动。"
+  },
+  {
+    "episode_id": "main-02",
+    "turn": "repeat",
+    "initial_state_id": 0,
+    "observation_pose": true,
+    "request": "帮我整理桌面，把碗放到盘子上，酒瓶放回酒架，已经放好的东西不用动。",
+    "start": {
+      "start": 321,
+      "stable_before": [
+        "bowl",
+        "wine_bottle"
+      ],
+      "state_before": "278416b64a4dcdeff8c5331f41024b71cde374c0c67418b2604e85bb48d21b67"
+    },
+    "initial_image_sha256": "e842b9f5c3f07615e19349419a96bf6a62acf0ac55fa0defcea09f8b0c41752f",
+    "model": "gpt-6.2-sol",
+    "tools": [
+      "observe_scene",
+      "finish"
+    ],
+    "motions": [],
+    "end": 321,
+    "final": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.389696345573469e-07,
+        "angular": 1.6659154113723558e-06,
+        "streak": 237
+      },
+      "wine_bottle": {
+        "on": true,
+        "contact": false,
+        "linear": 2.768296089974988e-07,
+        "angular": 3.755750117983046e-07,
+        "streak": 5
+      }
+    },
+    "pair_success": true,
+    "reply": "碗原本就在盘子上，酒瓶原本就在酒架上，两件都没有移动。"
+  },
+  {
+    "episode_id": "live-01",
+    "turn": "planner",
+    "initial_state_id": 0,
+    "observation_pose": false,
+    "request": "帮我整理桌面，把碗放到盘子上，酒瓶放回酒架，已经放好的东西不用动。",
+    "start": {
+      "start": 0,
+      "stable_before": [],
+      "state_before": "74be560aebbc35707b11d12c01717205af238ef5fe3dd9d3f80e90abfe7e8eeb"
+    },
+    "initial_image_sha256": "55b7e9988aa23eff68b15ec992ae183f3c2f1ac1c4308bd53d86e12ccaf80963",
+    "model": "gpt-6.2-sol",
+    "tools": [
+      "observe_scene",
+      "execute_wam",
+      "execute_wam",
+      "finish"
+    ],
+    "motions": [
+      {
+        "target": "bowl",
+        "instruction": "put the bowl on the plate",
+        "first_step": 1,
+        "last_step": 89,
+        "reason": "target_reached",
+        "success": true
+      },
+      {
+        "target": "wine_bottle",
+        "instruction": "put the wine bottle on the rack",
+        "first_step": 90,
+        "last_step": 369,
+        "reason": "exhausted",
+        "success": false
+      }
+    ],
+    "end": 369,
+    "final": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 1.3897003455029483e-07,
+        "angular": 1.665940761904329e-06,
+        "streak": 285
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.311851519070631e-14,
+        "angular": 9.969414814853063e-16,
+        "streak": 0
+      }
+    },
+    "pair_success": false,
+    "reply": "碗已成功放到盘子上。酒瓶未能放回酒架，仍在桌面上，操作已停止。"
+  }
+]

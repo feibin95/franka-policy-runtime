@@ -1,0 +1,384 @@
+{
+  "backend": "smolwam",
+  "device": "mps",
+  "reused_model": false,
+  "revision": "c269c6e3a9c113b2b04187daf977c09486e2eadc",
+  "code": "dde1e5bfe35c439499343c6d70e9cd32c96d0b36",
+  "load_s": 2.316476042033173,
+  "model_sha256": "dd1f0341e2718fc8eaf616401c83b1a376d0780d34d31a825d8053180c25772a",
+  "config_sha256": "b3916f24e4597611dd5ca99f46d0d9f3cd40a51919840d3cef92538bd7a54d99",
+  "chunk_size": 16,
+  "horizon": 16,
+  "proprio_dim": 9,
+  "input_size": 256,
+  "dtype": "torch.float32",
+  "call": 1,
+  "global_start": 0,
+  "score_source": "custom_goal_pair",
+  "group": "B",
+  "initial_state_id": 0,
+  "seed": 42,
+  "suite": "libero_goal",
+  "task_id": 8,
+  "environment_task": "put the bowl on the plate",
+  "control_mode": "relative",
+  "frequency": 20,
+  "budget": 280,
+  "wall_frequency": 20,
+  "dispatch_s": [
+    0.9918456670129672,
+    1.1083417090121657,
+    1.158509792003315,
+    1.2128380839712918,
+    1.26723670901265,
+    1.3216339999926277,
+    1.3760413749841973,
+    1.4304454589728266,
+    1.4848022919613868,
+    1.539123958966229,
+    1.5933315419824794,
+    1.6458287499845028,
+    1.7002674589748494,
+    1.7523300839820877,
+    1.8054903749725781,
+    1.8557939589954913,
+    2.3285794999683276,
+    2.380316333961673,
+    2.4346620839787647,
+    2.4887874589767307,
+    2.5392176249879412,
+    2.59381129196845,
+    2.648113542003557,
+    2.7015024590073153,
+    2.7560816669720225,
+    2.8104724590084516,
+    2.8634703750140034,
+    2.9179952919948846,
+    2.971821666986216,
+    3.023521499999333,
+    3.0771398749784566,
+    3.1309183340054005,
+    3.607546624960378,
+    3.6599615839659236,
+    3.714520249981433,
+    3.7689958339906298,
+    3.8225817090133205,
+    3.877091125003062,
+    3.9309612090000883,
+    3.9834668340045027,
+    4.037675833969843,
+    4.090245708997827,
+    4.144608041970059,
+    4.198198458994739,
+    4.252025208959822,
+    4.305036875011865,
+    4.355928791977931,
+    4.408499917015433,
+    4.905325083993375,
+    4.955964499968104,
+    5.009943999990355,
+    5.064185666968115,
+    5.117171874968335,
+    5.17109779198654,
+    5.222676833975129,
+    5.276577874959912,
+    5.330749124987051,
+    5.385056792001706,
+    5.439330541994423,
+    5.493447499989998,
+    5.547518500010483,
+    5.600734792009462,
+    5.65089283400448,
+    5.703929291979875,
+    6.171250417013653,
+    6.2254655419965275,
+    6.279628416988999,
+    6.333778041996993,
+    6.388027208973654,
+    6.43948979198467,
+    6.493783333979081,
+    6.548287749988958,
+    6.602755041967612,
+    6.657366750005167,
+    6.712029791960958,
+    6.766507999971509,
+    6.816804500005674,
+    6.869419208960608,
+    6.921199542004615,
+    6.972741541976575,
+    7.459284499986097,
+    7.512894374958705,
+    7.566339667013381,
+    7.620596083987039,
+    7.671870833961293,
+    7.722839791967999,
+    7.777358833991457,
+    7.831681708979886,
+    7.886147417011671
+  ],
+  "pacing_sleep_s": 1.6482922079158016,
+  "status": "target_reached",
+  "success": false,
+  "latencies_s": [
+    0.9899322079727426,
+    0.43725229101255536,
+    0.44041745900176466,
+    0.4573095419909805,
+    0.43009620800148696,
+    0.44826495804591104
+  ],
+  "waits_s": [
+    0.4188781250268221,
+    0.42288195801666006,
+    0.44609291694359854,
+    0.41415987501386553,
+    0.43375208298675716
+  ],
+  "events": [
+    {
+      "epoch": 1,
+      "request_step": 0,
+      "return_step": 0,
+      "request_queue": 0,
+      "activation_step": 0,
+      "discarded_tail": 0,
+      "first_index": 0,
+      "old_remaining": 0,
+      "length": 16,
+      "reason": "empty",
+      "lead_s": 0.35000000000000003,
+      "round_trip_s": 0.9914476670091972
+    },
+    {
+      "epoch": 1,
+      "request_step": 16,
+      "return_step": 16,
+      "request_queue": 0,
+      "activation_step": 16,
+      "discarded_tail": 0,
+      "first_index": 0,
+      "old_remaining": 0,
+      "length": 16,
+      "reason": "empty",
+      "lead_s": 0.35000000000000003,
+      "round_trip_s": 0.43811975000426173
+    },
+    {
+      "epoch": 1,
+      "request_step": 32,
+      "return_step": 32,
+      "request_queue": 0,
+      "activation_step": 32,
+      "discarded_tail": 0,
+      "first_index": 0,
+      "old_remaining": 0,
+      "length": 16,
+      "reason": "empty",
+      "lead_s": 0.35000000000000003,
+      "round_trip_s": 0.44117654097499326
+    },
+    {
+      "epoch": 1,
+      "request_step": 48,
+      "return_step": 48,
+      "request_queue": 0,
+      "activation_step": 48,
+      "discarded_tail": 0,
+      "first_index": 0,
+      "old_remaining": 0,
+      "length": 16,
+      "reason": "empty",
+      "lead_s": 0.35000000000000003,
+      "round_trip_s": 0.45806591701693833
+    },
+    {
+      "epoch": 1,
+      "request_step": 64,
+      "return_step": 64,
+      "request_queue": 0,
+      "activation_step": 64,
+      "discarded_tail": 0,
+      "first_index": 0,
+      "old_remaining": 0,
+      "length": 16,
+      "reason": "empty",
+      "lead_s": 0.35000000000000003,
+      "round_trip_s": 0.4308856249554083
+    },
+    {
+      "epoch": 1,
+      "request_step": 80,
+      "return_step": 80,
+      "request_queue": 0,
+      "activation_step": 80,
+      "discarded_tail": 0,
+      "first_index": 0,
+      "old_remaining": 0,
+      "length": 16,
+      "reason": "empty",
+      "lead_s": 0.35000000000000003,
+      "round_trip_s": 0.4490001249941997
+    }
+  ],
+  "task": "put the bowl on the plate",
+  "steps": 89,
+  "language_blocks": [
+    {
+      "step": 0,
+      "text": "put the bowl on the plate",
+      "tokens": 8,
+      "source": "cache",
+      "text_reused": false,
+      "embedding_sha256": "ce8dc2190cf6727ea503958c69b8f81c871597f75fa243d51c6c0a163cfb7dbf"
+    },
+    {
+      "step": 16,
+      "text": "put the bowl on the plate",
+      "tokens": 8,
+      "source": "cache",
+      "text_reused": true,
+      "embedding_sha256": "ce8dc2190cf6727ea503958c69b8f81c871597f75fa243d51c6c0a163cfb7dbf"
+    },
+    {
+      "step": 32,
+      "text": "put the bowl on the plate",
+      "tokens": 8,
+      "source": "cache",
+      "text_reused": true,
+      "embedding_sha256": "ce8dc2190cf6727ea503958c69b8f81c871597f75fa243d51c6c0a163cfb7dbf"
+    },
+    {
+      "step": 48,
+      "text": "put the bowl on the plate",
+      "tokens": 8,
+      "source": "cache",
+      "text_reused": true,
+      "embedding_sha256": "ce8dc2190cf6727ea503958c69b8f81c871597f75fa243d51c6c0a163cfb7dbf"
+    },
+    {
+      "step": 64,
+      "text": "put the bowl on the plate",
+      "tokens": 8,
+      "source": "cache",
+      "text_reused": true,
+      "embedding_sha256": "ce8dc2190cf6727ea503958c69b8f81c871597f75fa243d51c6c0a163cfb7dbf"
+    },
+    {
+      "step": 80,
+      "text": "put the bowl on the plate",
+      "tokens": 8,
+      "source": "cache",
+      "text_reused": true,
+      "embedding_sha256": "ce8dc2190cf6727ea503958c69b8f81c871597f75fa243d51c6c0a163cfb7dbf"
+    }
+  ],
+  "episode_id": "main-02",
+  "controller": "OSC_POSE",
+  "reset_s": 2.311729874985758,
+  "initial_sha256": "66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd",
+  "settled_sha256": "74be560aebbc35707b11d12c01717205af238ef5fe3dd9d3f80e90abfe7e8eeb",
+  "initial_sim_s": 0.5000000000000003,
+  "observations": {
+    "observation.images.image": [
+      [
+        256,
+        256,
+        3
+      ],
+      "uint8",
+      0.0,
+      242.0,
+      "bf625a5cfc3ab8461664ffa068d19d18dfea421a1ef85cc22c0a16b1859d2b4f"
+    ],
+    "observation.images.image2": [
+      [
+        256,
+        256,
+        3
+      ],
+      "uint8",
+      0.0,
+      243.0,
+      "d7160948e374b620426103b029b6701294b6c8c6bb0ee2b54460183a55e2010a"
+    ],
+    "observation.state": [
+      [
+        8
+      ],
+      "float32",
+      -0.20711550116539001,
+      3.140920400619507,
+      "032741bda0249792e48e30005bbb405f01a6805759c28a0dc808dcb08eb7c120"
+    ],
+    "wam.proprio": [
+      [
+        9
+      ],
+      "float64",
+      -0.2071155026637334,
+      1.1786410954640465,
+      "1d77cf83ad3fde36225c5662a0715dc86f2276b3b6dcf0a6a64eeefdb9b8ceda"
+    ]
+  },
+  "execution": {
+    "backend": "LiberoOscBackend",
+    "epoch": 1,
+    "calls": 89,
+    "completed": 89,
+    "unknown": false
+  },
+  "action_forward": true,
+  "single_frame_convs": 22,
+  "initial_wait_s": 0.9901444590068422,
+  "simulation_s": 4.449999999999677,
+  "terminated": false,
+  "truncated": false,
+  "first_osc_chunk": [
+    [
+      1,
+      16,
+      7
+    ],
+    -1.0,
+    0.903672456741333
+  ],
+  "wall_s": 7.918915583984926,
+  "object_metrics": {
+    "target": "bowl",
+    "predicates": {
+      "bowl": [
+        "on",
+        "akita_black_bowl_1",
+        "plate_1"
+      ],
+      "wine_bottle": [
+        "on",
+        "wine_bottle_1",
+        "wine_rack_1_top_region"
+      ]
+    },
+    "stable": [
+      "bowl"
+    ],
+    "objects": {
+      "bowl": {
+        "on": true,
+        "contact": false,
+        "linear": 0.00010675422994360902,
+        "angular": 0.06263552551351159,
+        "streak": 5
+      },
+      "wine_bottle": {
+        "on": false,
+        "contact": false,
+        "linear": 2.3118511198097302e-14,
+        "angular": 1.013650027525283e-15,
+        "streak": 0
+      }
+    }
+  },
+  "target_success": true,
+  "queued_before_stop": 7,
+  "queue_after_stop": 0,
+  "pending_after_stop": 0
+}

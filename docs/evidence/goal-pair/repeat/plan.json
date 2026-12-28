@@ -1,0 +1,55 @@
+{
+  "request": "帮我整理桌面，把碗放到盘子上，酒瓶放回酒架，已经放好的东西不用动。",
+  "model": "gpt-6.2-sol",
+  "calls": [
+    {
+      "tool": "observe_scene",
+      "arguments": {},
+      "admitted": true,
+      "image_sha256": "e842b9f5c3f07615e19349419a96bf6a62acf0ac55fa0defcea09f8b0c41752f",
+      "result": {
+        "kind": "现场照片"
+      }
+    },
+    {
+      "tool": "finish",
+      "arguments": {
+        "reply": "碗原本就在盘子上，酒瓶原本就在酒架上，两件都没有移动。"
+      },
+      "admitted": true,
+      "result": {
+        "_finish": true,
+        "reply": "碗原本就在盘子上，酒瓶原本就在酒架上，两件都没有移动。"
+      }
+    }
+  ],
+  "reply": "碗原本就在盘子上，酒瓶原本就在酒架上，两件都没有移动。",
+  "finish": {
+    "_finish": true,
+    "reply": "碗原本就在盘子上，酒瓶原本就在酒架上，两件都没有移动。"
+  },
+  "sdk": {
+    "events": [
+      {
+        "tool": "observe_scene",
+        "status": "completed",
+        "arguments": {},
+        "completed_at_ms": 1798466540234,
+        "image_sha256": [
+          "e842b9f5c3f07615e19349419a96bf6a62acf0ac55fa0defcea09f8b0c41752f"
+        ]
+      },
+      {
+        "tool": "finish",
+        "status": "completed",
+        "arguments": {
+          "reply": "碗原本就在盘子上，酒瓶原本就在酒架上，两件都没有移动。"
+        },
+        "completed_at_ms": 1798466544223,
+        "image_sha256": []
+      }
+    ],
+    "finish_started_ms": 1798466544219
+  },
+  "stop_reason": "finish"
+}
