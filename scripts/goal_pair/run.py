@@ -13,7 +13,7 @@ from scripts.phase06 import run
 from scripts.phase09a.scene import publish
 from scripts.goal_pair.baseline import TASKS, setup_policy
 from scripts.goal_pair.scene import Pair, SIZE
-from scripts.tabletop.session import record_video
+from scripts.goal_pair.video import record_video
 from scripts.wam import driver
 
 REQUEST = "帮我整理桌面，把碗放到盘子上，酒瓶放回酒架，已经放好的东西不用动。"

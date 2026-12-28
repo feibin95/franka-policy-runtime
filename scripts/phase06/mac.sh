@@ -34,10 +34,6 @@ if [[ "${1:-}" == "--goal-pair" ]]; then
     fi
     exec "$python" -B -u -m scripts.goal_pair.run "$@"
 fi
-if [[ "${1:-}" == "--tabletop" ]]; then
-    shift
-    exec "$python" -B -u -m scripts.tabletop.run "$@"
-fi
 if [[ "${1:-}" == "--phase11" ]]; then
     shift
     exec "$python" -B -u -m scripts.phase11.run "$@"

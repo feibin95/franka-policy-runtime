@@ -52,7 +52,7 @@ python3 -B -m scripts.goal_pair.verify docs/evidence/goal-pair --showcase
 python3 -B -m scripts.phase12.verify
 ```
 
-[重新运行桌面整理](docs/evidence/goal-pair/#复现) · [运行双物体恢复实验](docs/evidence/tabletop/#复现) · [早期七件入篮演示，使用手写位姿抓放](docs/evidence/clear-table/)
+[重新运行桌面整理](docs/evidence/goal-pair/#复现) · [运行双物体恢复实验](docs/evidence/tabletop/#复现)
 
 <details>
 <summary>运行轻量单元测试</summary>
